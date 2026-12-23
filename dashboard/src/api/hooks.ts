@@ -78,3 +78,27 @@ function useDebounced<T>(value: T, delayMs: number): T {
   }, [value, delayMs]);
   return v;
 }
+
+export function useEnrich() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: async (descriptors: string[]): Promise<EnrichmentRequest[]> => {
+      if (descriptors.length === 1) {
+        const one = await apiFetch<EnrichmentRequest>("/enrich/", {
+          method: "POST",
+          body: JSON.stringify({ descriptor: descriptors[0] }),
+        });
+        return [one];
+      }
+      return apiFetch<EnrichmentRequest[]>("/enrich/batch/", {
+        method: "POST",
+        body: JSON.stringify({ descriptors }),
+      });
+    },
+    onSuccess: () => {
+      for (const key of ["overview", "daily", "requests", "unmatched"]) {
+        void qc.invalidateQueries({ queryKey: [key] });
+      }
+    },
+  });
+}
