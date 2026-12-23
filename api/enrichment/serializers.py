@@ -75,3 +75,7 @@ class DailyQuerySerializer(serializers.Serializer):
 
 class UnmatchedQuerySerializer(serializers.Serializer):
     limit = serializers.IntegerField(required=False, min_value=1, max_value=500, default=50)
+
+
+class ConfirmInputSerializer(serializers.Serializer):
+    merchant_id = serializers.IntegerField(min_value=1)

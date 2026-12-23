@@ -1,15 +1,17 @@
 from rest_framework import status
-from rest_framework.exceptions import ValidationError
+from rest_framework.exceptions import NotFound, ValidationError
 from rest_framework.generics import ListAPIView
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from core.pagination import RequestPagination
+from merchants.models import Merchant
 
 from . import services, stats
 from .models import EnrichmentRequest
 from .serializers import (
     BatchEnrichInputSerializer,
+    ConfirmInputSerializer,
     DailyQuerySerializer,
     EnrichInputSerializer,
     EnrichmentRequestSerializer,
@@ -75,3 +77,18 @@ class UnmatchedStatsView(APIView):
         q = UnmatchedQuerySerializer(data=request.query_params)
         q.is_valid(raise_exception=True)
         return Response(stats.top_unmatched(q.validated_data["limit"]))
+
+
+class ConfirmView(APIView):
+    def post(self, request, pk: int):
+        data = ConfirmInputSerializer(data=request.data)
+        data.is_valid(raise_exception=True)
+        try:
+            result = services.confirm(pk, data.validated_data["merchant_id"])
+        except EnrichmentRequest.DoesNotExist as exc:
+            raise NotFound("enrichment request not found") from exc
+        except Merchant.DoesNotExist as exc:
+            raise NotFound("merchant not found") from exc
+        except ValueError as exc:
+            raise ValidationError({"detail": str(exc)}) from exc
+        return Response(result)
