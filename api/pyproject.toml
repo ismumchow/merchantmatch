@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merchantmatch-api"
+version = "0.1.0"
+description = "Transaction enrichment API: raw card descriptors to clean merchants"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.1,<5.2",
+    "djangorestframework>=3.15,<3.16",
+    "psycopg[binary]>=3.2,<4",
+    "django-environ>=0.11",
+    "whitenoise>=6.7",
+    "gunicorn>=23",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-django>=4.9",
+    "ruff>=0.7",
+]
+
+[tool.setuptools.packages.find]
+include = ["config*", "core*", "merchants*", "enrichment*"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["migrations"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
