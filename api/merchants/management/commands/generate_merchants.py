@@ -45,18 +45,27 @@ class Command(BaseCommand):
             )
 
     def _lookalikes(self, candidates: list[str]) -> set[str]:
-        """Candidates whose trigram similarity to an existing alias exceeds the threshold."""
+        """Candidates whose trigram similarity to a *real* (curated) alias exceeds the threshold.
+
+        Compared against the curated catalog only: that is the set synthetic merchants must
+        not shadow, and it is small enough (about a thousand rows) that a semi-join with
+        similarity() stays fast while the synthetic tables grow.
+        """
         with connection.cursor() as cur:
             cur.execute(
-                "SELECT set_config('pg_trgm.similarity_threshold', %s, true)",
-                [str(LOOKALIKE_THRESHOLD)],
-            )
-            cur.execute(
                 """
+                WITH real_aliases AS (
+                    SELECT a.alias
+                    FROM merchants_merchantalias a
+                    JOIN merchants_merchant m ON m.id = a.merchant_id
+                    WHERE m.slug NOT LIKE 'syn-%%'
+                )
                 SELECT c FROM unnest(%s::text[]) AS c
-                WHERE EXISTS (SELECT 1 FROM merchants_merchantalias a WHERE a.alias %% c)
+                WHERE EXISTS (
+                    SELECT 1 FROM real_aliases r WHERE similarity(r.alias, c) > %s
+                )
                 """,
-                [candidates],
+                [candidates, LOOKALIKE_THRESHOLD],
             )
             return {row[0] for row in cur.fetchall()}
 
