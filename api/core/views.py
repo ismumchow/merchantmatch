@@ -1,4 +1,7 @@
+from django.conf import settings
 from django.db import DatabaseError, connection
+from django.http import FileResponse, Http404
+from django.views import View
 from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.views import APIView
@@ -25,3 +28,13 @@ class WhoAmIView(APIView):
 
     def get(self, request):
         return Response({"key": request.auth.prefix, "name": request.auth.name})
+
+
+class SpaView(View):
+    """Serve the dashboard's index.html for any non-API path so client-side routes deep-link."""
+
+    def get(self, request, *args, **kwargs):
+        index = settings.DASHBOARD_DIST / "index.html"
+        if not index.is_file():
+            raise Http404("Dashboard is not built. Run `npm run build` in dashboard/.")
+        return FileResponse(open(index, "rb"), content_type="text/html")

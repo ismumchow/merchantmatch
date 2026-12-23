@@ -23,6 +23,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.middleware.common.CommonMiddleware",
 ]
 
@@ -42,7 +43,15 @@ TIME_ZONE = "UTC"
 USE_I18N = False
 USE_TZ = True
 
+# No Django static files of our own (no admin, JSON-only API), so no STATIC_ROOT.
 STATIC_URL = "static/"
+
+# The built dashboard (dashboard/dist) is copied here by the Dockerfile. WhiteNoise serves
+# its assets at the site root; core.views.SpaView serves index.html for client-side routes.
+DASHBOARD_DIST = Path(env("DASHBOARD_DIST", default=str(BASE_DIR / "dashboard_dist")))
+WHITENOISE_ROOT = DASHBOARD_DIST if DASHBOARD_DIST.is_dir() else None
+WHITENOISE_INDEX_FILE = True
+WHITENOISE_MAX_AGE = 60 * 60 * 24 * 7
 
 REST_FRAMEWORK = {
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
