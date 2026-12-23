@@ -40,13 +40,16 @@ class EnrichmentRequest(models.Model):
         indexes = [
             # Keyset pagination: newest first.
             models.Index(F("created_at").desc(), F("id").desc(), name="req_created_id_desc_idx"),
-            # Stats grouped by method over a time window.
-            models.Index(fields=["method", "created_at"], name="req_method_created_idx"),
-            # Catalog-gap view: only the unmatched slice needs a descriptor index.
+            # Daily stats: range on created_at, method read from the index (index-only scan).
+            # Measured in docs/performance.md entry 4; (method, created_at) was the wrong order.
+            models.Index(fields=["created_at", "method"], name="req_created_method_idx"),
+            # Catalog-gap view: covering partial index so the top-unmatched query never
+            # touches the heap (entry 5).
             models.Index(
                 fields=["normalized_descriptor"],
+                include=["id"],
                 name="req_unmatched_norm_idx",
-                condition=Q(method="unmatched"),
+                condition=Q(method="unmatched") & ~Q(normalized_descriptor=""),
             ),
         ]
 

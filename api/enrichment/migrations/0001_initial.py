@@ -6,34 +6,82 @@ from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-
     initial = True
 
     dependencies = [
-        ('core', '0001_initial'),
-        ('merchants', '0001_initial'),
+        ("core", "0001_initial"),
+        ("merchants", "0001_initial"),
     ]
 
     operations = [
         migrations.CreateModel(
-            name='EnrichmentRequest',
+            name="EnrichmentRequest",
             fields=[
-                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
-                ('raw_descriptor', models.CharField(max_length=255)),
-                ('normalized_descriptor', models.CharField(max_length=255)),
-                ('extracted_city', models.CharField(blank=True, max_length=100)),
-                ('extracted_state', models.CharField(blank=True, max_length=2)),
-                ('tokens_removed', models.JSONField(default=list)),
-                ('amount', models.DecimalField(blank=True, decimal_places=2, max_digits=12, null=True)),
-                ('method', models.CharField(choices=[('exact', 'Exact alias'), ('trigram', 'Trigram similarity'), ('confirmed', 'Confirmed by a human'), ('unmatched', 'Unmatched')], max_length=16)),
-                ('confidence', models.DecimalField(decimal_places=3, max_digits=4)),
-                ('latency_ms', models.PositiveIntegerField()),
-                ('created_at', models.DateTimeField(default=django.utils.timezone.now)),
-                ('api_key', models.ForeignKey(blank=True, null=True, on_delete=django.db.models.deletion.SET_NULL, related_name='requests', to='core.apikey')),
-                ('merchant', models.ForeignKey(blank=True, null=True, on_delete=django.db.models.deletion.SET_NULL, related_name='requests', to='merchants.merchant')),
+                (
+                    "id",
+                    models.BigAutoField(
+                        auto_created=True, primary_key=True, serialize=False, verbose_name="ID"
+                    ),
+                ),
+                ("raw_descriptor", models.CharField(max_length=255)),
+                ("normalized_descriptor", models.CharField(max_length=255)),
+                ("extracted_city", models.CharField(blank=True, max_length=100)),
+                ("extracted_state", models.CharField(blank=True, max_length=2)),
+                ("tokens_removed", models.JSONField(default=list)),
+                (
+                    "amount",
+                    models.DecimalField(blank=True, decimal_places=2, max_digits=12, null=True),
+                ),
+                (
+                    "method",
+                    models.CharField(
+                        choices=[
+                            ("exact", "Exact alias"),
+                            ("trigram", "Trigram similarity"),
+                            ("confirmed", "Confirmed by a human"),
+                            ("unmatched", "Unmatched"),
+                        ],
+                        max_length=16,
+                    ),
+                ),
+                ("confidence", models.DecimalField(decimal_places=3, max_digits=4)),
+                ("latency_ms", models.PositiveIntegerField()),
+                ("created_at", models.DateTimeField(default=django.utils.timezone.now)),
+                (
+                    "api_key",
+                    models.ForeignKey(
+                        blank=True,
+                        null=True,
+                        on_delete=django.db.models.deletion.SET_NULL,
+                        related_name="requests",
+                        to="core.apikey",
+                    ),
+                ),
+                (
+                    "merchant",
+                    models.ForeignKey(
+                        blank=True,
+                        null=True,
+                        on_delete=django.db.models.deletion.SET_NULL,
+                        related_name="requests",
+                        to="merchants.merchant",
+                    ),
+                ),
             ],
             options={
-                'indexes': [models.Index(models.OrderBy(models.F('created_at'), descending=True), models.OrderBy(models.F('id'), descending=True), name='req_created_id_desc_idx'), models.Index(fields=['method', 'created_at'], name='req_method_created_idx'), models.Index(condition=models.Q(('method', 'unmatched')), fields=['normalized_descriptor'], name='req_unmatched_norm_idx')],
+                "indexes": [
+                    models.Index(
+                        models.OrderBy(models.F("created_at"), descending=True),
+                        models.OrderBy(models.F("id"), descending=True),
+                        name="req_created_id_desc_idx",
+                    ),
+                    models.Index(fields=["method", "created_at"], name="req_method_created_idx"),
+                    models.Index(
+                        condition=models.Q(("method", "unmatched")),
+                        fields=["normalized_descriptor"],
+                        name="req_unmatched_norm_idx",
+                    ),
+                ],
             },
         ),
     ]
