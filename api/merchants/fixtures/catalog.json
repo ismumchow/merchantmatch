@@ -104,7 +104,8 @@
       "aliases": [
         "DUNKIN",
         "DUNKIN DONUTS",
-        "DUNKIN'"
+        "DUNKIN'",
+        "DD/BR"
       ]
     },
     {
@@ -981,7 +982,8 @@
       "aliases": [
         "HEB",
         "H-E-B",
-        "H E B"
+        "H E B",
+        "HEB ONLINE"
       ]
     },
     {
@@ -1334,7 +1336,9 @@
       "state": "",
       "aliases": [
         "NJ TRANSIT",
-        "NJT"
+        "NJT",
+        "NJT RAIL",
+        "NJ TRANSIT RAIL"
       ]
     },
     {
@@ -2845,8 +2849,8 @@
       "city": "",
       "state": "",
       "aliases": [
-        "1-800 CONTACTS",
-        "1 800 CONTACTS"
+        "1 800 CONTACTS",
+        "800 CONTACTS"
       ]
     },
     {
@@ -3728,7 +3732,8 @@
         "VERIZON",
         "VERIZON WIRELESS",
         "VZ WIRELESS",
-        "VZW"
+        "VZW",
+        "VERIZON WRLS"
       ]
     },
     {
@@ -4439,7 +4444,8 @@
       "aliases": [
         "U-HAUL",
         "UHAUL",
-        "U HAUL"
+        "U HAUL",
+        "U-HAUL MOVING & STORAGE"
       ]
     },
     {

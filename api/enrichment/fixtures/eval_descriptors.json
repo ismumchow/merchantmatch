@@ -1,0 +1,1658 @@
+[
+  {
+    "descriptor": "STARBUCKS STORE 08765 SEATTLE WA",
+    "expected": "starbucks"
+  },
+  {
+    "descriptor": "STARBUCKS 800-782-7282 WA",
+    "expected": "starbucks"
+  },
+  {
+    "descriptor": "SQ *STARBUCKS COFFEE",
+    "expected": "starbucks"
+  },
+  {
+    "descriptor": "Starbucks Store 12345 Brooklyn NY",
+    "expected": "starbucks"
+  },
+  {
+    "descriptor": "STARBUCKS CARD RELOAD 800-782-7282",
+    "expected": "starbucks"
+  },
+  {
+    "descriptor": "DUNKIN #345678 Q35 BROOKLYN NY",
+    "expected": "dunkin"
+  },
+  {
+    "descriptor": "DUNKIN DONUTS 123456 JERSEY CITY NJ",
+    "expected": "dunkin"
+  },
+  {
+    "descriptor": "DD/BR #351234 Q35",
+    "expected": "dunkin"
+  },
+  {
+    "descriptor": "SQ *BLUE BOTTLE COF 4155551234 CA",
+    "expected": "blue-bottle-coffee"
+  },
+  {
+    "descriptor": "BLUE BOTTLE COFFEE BROOKLYN NY",
+    "expected": "blue-bottle-coffee"
+  },
+  {
+    "descriptor": "PEETS COFFEE #123 SAN FRANCISCO CA",
+    "expected": "peets-coffee"
+  },
+  {
+    "descriptor": "Peet's Coffee & Tea 04521",
+    "expected": "peets-coffee"
+  },
+  {
+    "descriptor": "TST* GREGORYS COFFEE - 41ST NEW YORK NY",
+    "expected": "gregorys-coffee"
+  },
+  {
+    "descriptor": "SQ *DEVOCION BROOKLYN NY",
+    "expected": "devocion"
+  },
+  {
+    "descriptor": "TST* JOE COFFEE COMPANY NEW YORK NY",
+    "expected": "joe-coffee"
+  },
+  {
+    "descriptor": "DUTCH BROS #284 PORTLAND OR",
+    "expected": "dutch-bros"
+  },
+  {
+    "descriptor": "TIM HORTONS #2345 BUFFALO NY",
+    "expected": "tim-hortons"
+  },
+  {
+    "descriptor": "CHIPOTLE 1839 NEW YORK NY",
+    "expected": "chipotle-mexican-grill"
+  },
+  {
+    "descriptor": "CHIPOTLE ONLINE 1800244-6227 CA",
+    "expected": "chipotle-mexican-grill"
+  },
+  {
+    "descriptor": "Chipotle Mexican Gr 0987 BROOKLYN NY",
+    "expected": "chipotle-mexican-grill"
+  },
+  {
+    "descriptor": "PANERA BREAD #601234 CHICAGO IL",
+    "expected": "panera-bread"
+  },
+  {
+    "descriptor": "SWEETGREEN NOMAD NEW YORK NY",
+    "expected": "sweetgreen"
+  },
+  {
+    "descriptor": "TST* SWEETGREEN - WILLIAMSBURG BROOKLYN NY",
+    "expected": "sweetgreen"
+  },
+  {
+    "descriptor": "SHAKE SHACK 1234 NEW YORK NY",
+    "expected": "shake-shack"
+  },
+  {
+    "descriptor": "OLIVE GARDEN 00012345 ORLANDO FL",
+    "expected": "olive-garden"
+  },
+  {
+    "descriptor": "CHEESECAKE FACTORY #43 BOSTON MA",
+    "expected": "the-cheesecake-factory"
+  },
+  {
+    "descriptor": "APPLEBEES 8765 TAMPA FL",
+    "expected": "applebees"
+  },
+  {
+    "descriptor": "CHILIS GRILL BAR 1234 DALLAS TX",
+    "expected": "chilis"
+  },
+  {
+    "descriptor": "BUFFALO WILD WINGS 3298 COLUMBUS OH",
+    "expected": "buffalo-wild-wings"
+  },
+  {
+    "descriptor": "TEXAS ROADHOUSE #1234 AUSTIN TX",
+    "expected": "texas-roadhouse"
+  },
+  {
+    "descriptor": "CAVA GRILL 0456 WASHINGTON DC",
+    "expected": "cava"
+  },
+  {
+    "descriptor": "JOE'S PIZZA 1435 BROADWAY NEW YORK NY",
+    "expected": "joes-pizza"
+  },
+  {
+    "descriptor": "KATZ'S DELICATESSEN NEW YORK NY",
+    "expected": "katzs-delicatessen"
+  },
+  {
+    "descriptor": "TST* XIAN FAMOUS FOODS - 45TH NEW YORK NY",
+    "expected": "xian-famous-foods"
+  },
+  {
+    "descriptor": "LOS TACOS NO 1 CHELSEA NEW YORK NY",
+    "expected": "los-tacos-no-1"
+  },
+  {
+    "descriptor": "ROBERTAS PIZZA BROOKLYN NY",
+    "expected": "robertas"
+  },
+  {
+    "descriptor": "PF CHANGS #9876 SCOTTSDALE AZ",
+    "expected": "p-f-changs"
+  },
+  {
+    "descriptor": "IHOP 3456 BROOKLYN NY",
+    "expected": "ihop"
+  },
+  {
+    "descriptor": "DENNYS #8765 LAS VEGAS NV",
+    "expected": "dennys"
+  },
+  {
+    "descriptor": "WAFFLE HOUSE 1234 ATLANTA GA",
+    "expected": "waffle-house"
+  },
+  {
+    "descriptor": "CRACKER BARREL #567 NASHVILLE TN",
+    "expected": "cracker-barrel"
+  },
+  {
+    "descriptor": "MCDONALD'S F12345 CHICAGO IL",
+    "expected": "mcdonalds"
+  },
+  {
+    "descriptor": "MCDONALDS 4567 BROOKLYN NY",
+    "expected": "mcdonalds"
+  },
+  {
+    "descriptor": "MCD 23456 QUEENS NY",
+    "expected": "mcdonalds"
+  },
+  {
+    "descriptor": "BURGER KING #12345 BROOKLYN NY",
+    "expected": "burger-king"
+  },
+  {
+    "descriptor": "WENDYS #6789 HOUSTON TX",
+    "expected": "wendys"
+  },
+  {
+    "descriptor": "TACO BELL 030123 PHOENIX AZ",
+    "expected": "taco-bell"
+  },
+  {
+    "descriptor": "CHICK-FIL-A #02345 ATLANTA GA",
+    "expected": "chick-fil-a"
+  },
+  {
+    "descriptor": "CHICKFILA 02345 ATLANTA GA",
+    "expected": "chick-fil-a"
+  },
+  {
+    "descriptor": "SUBWAY 12345 BROOKLYN NY",
+    "expected": "subway"
+  },
+  {
+    "descriptor": "KFC J625012 LOUISVILLE KY",
+    "expected": "kfc"
+  },
+  {
+    "descriptor": "POPEYES 11234 NEW ORLEANS LA",
+    "expected": "popeyes"
+  },
+  {
+    "descriptor": "FIVE GUYS NY 1234 NEW YORK NY",
+    "expected": "five-guys"
+  },
+  {
+    "descriptor": "IN N OUT BURGER #123 LOS ANGELES CA",
+    "expected": "in-n-out-burger"
+  },
+  {
+    "descriptor": "WINGSTOP 0987 DALLAS TX",
+    "expected": "wingstop"
+  },
+  {
+    "descriptor": "RAISING CANES 123 BATON ROUGE LA",
+    "expected": "raising-canes"
+  },
+  {
+    "descriptor": "SONIC DRIVE IN #4567 OKLAHOMA CITY OK",
+    "expected": "sonic-drive-in"
+  },
+  {
+    "descriptor": "DOMINOS 5678 BROOKLYN NY",
+    "expected": "dominos-pizza"
+  },
+  {
+    "descriptor": "Domino's 5678 877-366-4667 MI",
+    "expected": "dominos-pizza"
+  },
+  {
+    "descriptor": "PIZZA HUT 034567 DALLAS TX",
+    "expected": "pizza-hut"
+  },
+  {
+    "descriptor": "PAPA JOHNS #1234 LOUISVILLE KY",
+    "expected": "papa-johns"
+  },
+  {
+    "descriptor": "LITTLE CAESARS 1234 DETROIT MI",
+    "expected": "little-caesars"
+  },
+  {
+    "descriptor": "JERSEY MIKES 12345 BROOKLYN NY",
+    "expected": "jersey-mikes"
+  },
+  {
+    "descriptor": "JIMMY JOHNS - 1234 CHICAGO IL",
+    "expected": "jimmy-johns"
+  },
+  {
+    "descriptor": "PANDA EXPRESS #1234 LOS ANGELES CA",
+    "expected": "panda-express"
+  },
+  {
+    "descriptor": "DAIRY QUEEN #12345 MINNEAPOLIS MN",
+    "expected": "dairy-queen"
+  },
+  {
+    "descriptor": "KRISPY KREME #123 CHARLOTTE NC",
+    "expected": "krispy-kreme"
+  },
+  {
+    "descriptor": "WHOLEFDS MKT 10258 NEW YORK NY",
+    "expected": "whole-foods-market"
+  },
+  {
+    "descriptor": "WHOLEFDS BKN 10258 BROOKLYN NY",
+    "expected": "whole-foods-market"
+  },
+  {
+    "descriptor": "WHOLE FOODS MARKET 10258 BROOKLYN NY",
+    "expected": "whole-foods-market"
+  },
+  {
+    "descriptor": "TRADER JOE'S #552 QPS BROOKLYN NY",
+    "expected": "trader-joes"
+  },
+  {
+    "descriptor": "TRADER JOE S #543 BROOKLYN NY",
+    "expected": "trader-joes"
+  },
+  {
+    "descriptor": "KROGER #0456 CINCINNATI OH",
+    "expected": "kroger"
+  },
+  {
+    "descriptor": "SAFEWAY #1234 SAN FRANCISCO CA",
+    "expected": "safeway"
+  },
+  {
+    "descriptor": "PUBLIX SUPER MAR 1234 MIAMI FL",
+    "expected": "publix"
+  },
+  {
+    "descriptor": "PUBLIX #1234 ORLANDO FL",
+    "expected": "publix"
+  },
+  {
+    "descriptor": "H-E-B #123 AUSTIN TX",
+    "expected": "h-e-b"
+  },
+  {
+    "descriptor": "HEB ONLINE 0123 SAN ANTONIO TX",
+    "expected": "h-e-b"
+  },
+  {
+    "descriptor": "WEGMANS #12 ROCHESTER NY",
+    "expected": "wegmans"
+  },
+  {
+    "descriptor": "ALDI 12345 BROOKLYN NY",
+    "expected": "aldi"
+  },
+  {
+    "descriptor": "LIDL US 1234 PHILADELPHIA PA",
+    "expected": "lidl"
+  },
+  {
+    "descriptor": "SPROUTS FARMERS MKT #123 PHOENIX AZ",
+    "expected": "sprouts-farmers-market"
+  },
+  {
+    "descriptor": "STOP & SHOP 0123 BOSTON MA",
+    "expected": "stop-and-shop"
+  },
+  {
+    "descriptor": "KEY FOOD MARKETPLACE BROOKLYN NY",
+    "expected": "key-food"
+  },
+  {
+    "descriptor": "KEY FOOD 1234 BROOKLYN NY",
+    "expected": "key-food"
+  },
+  {
+    "descriptor": "FOOD BAZAAR SUPERMARKET BROOKLYN NY",
+    "expected": "food-bazaar"
+  },
+  {
+    "descriptor": "SHOPRITE OF BROOKLYN BROOKLYN NY",
+    "expected": "shoprite"
+  },
+  {
+    "descriptor": "COSTCO WHSE #0123 BROOKLYN NY",
+    "expected": "costco"
+  },
+  {
+    "descriptor": "COSTCO GAS #0123 BROOKLYN NY",
+    "expected": "costco-gas"
+  },
+  {
+    "descriptor": "SAMSCLUB #4567 DALLAS TX",
+    "expected": "sams-club"
+  },
+  {
+    "descriptor": "BJS WHOLESALE #123 BROOKLYN NY",
+    "expected": "bjs-wholesale-club"
+  },
+  {
+    "descriptor": "FRESHDIRECT 718-928-1000 NY",
+    "expected": "fresh-direct"
+  },
+  {
+    "descriptor": "INSTACART*SUBSCRIPTION",
+    "expected": "instacart"
+  },
+  {
+    "descriptor": "INSTACART HTTPSINSTACAR CA",
+    "expected": "instacart"
+  },
+  {
+    "descriptor": "GOPUFF 855-400-7833 PA",
+    "expected": "gopuff"
+  },
+  {
+    "descriptor": "UBER *TRIP HELP.UBER.COM",
+    "expected": "uber"
+  },
+  {
+    "descriptor": "UBER* PENDING",
+    "expected": "uber"
+  },
+  {
+    "descriptor": "UBER *ONE HELP.UBER.COM CA",
+    "expected": "uber"
+  },
+  {
+    "descriptor": "PAYPAL *UBER",
+    "expected": "uber"
+  },
+  {
+    "descriptor": "LYFT *RIDE SUN 8AM",
+    "expected": "lyft"
+  },
+  {
+    "descriptor": "LYFT *1 RIDE 05-12 SAN FRANCISCO CA",
+    "expected": "lyft"
+  },
+  {
+    "descriptor": "LYFT *CITI BIKE",
+    "expected": "citi-bike"
+  },
+  {
+    "descriptor": "CITI BIKE 855-245-3311 NY",
+    "expected": "citi-bike"
+  },
+  {
+    "descriptor": "MTA*NYCT PAYGO NEW YORK NY",
+    "expected": "mta"
+  },
+  {
+    "descriptor": "MTA METROCARD 1 2 NEW YORK NY",
+    "expected": "mta"
+  },
+  {
+    "descriptor": "NJT RAIL TICKETS NEWARK NJ",
+    "expected": "nj-transit"
+  },
+  {
+    "descriptor": "AMTRAK .COM 1234567890 DC",
+    "expected": "amtrak"
+  },
+  {
+    "descriptor": "ZIPCAR INC 866-494-7227 MA",
+    "expected": "zipcar"
+  },
+  {
+    "descriptor": "HERTZ RENT-A-CAR 1234 ORLANDO FL",
+    "expected": "hertz"
+  },
+  {
+    "descriptor": "ENTERPRISE RENTACAR 1234 DENVER CO",
+    "expected": "enterprise-rent-a-car"
+  },
+  {
+    "descriptor": "REVEL TRANSIT BROOKLYN NY",
+    "expected": "revel"
+  },
+  {
+    "descriptor": "DD *DOORDASH CHIPOTLE 855-431-0459 CA",
+    "expected": "doordash"
+  },
+  {
+    "descriptor": "DOORDASH*DASHPASS 855-973-1040 CA",
+    "expected": "doordash"
+  },
+  {
+    "descriptor": "DOORDASH*SHAKESHACK 855-973-1040 CA",
+    "expected": "doordash"
+  },
+  {
+    "descriptor": "UBER *EATS PENDING",
+    "expected": "uber-eats"
+  },
+  {
+    "descriptor": "UBER *EATS HELP.UBER.COM",
+    "expected": "uber-eats"
+  },
+  {
+    "descriptor": "GRUBHUB*SEAMLESS",
+    "expected": "grubhub"
+  },
+  {
+    "descriptor": "GRUBHUBSEAMLESS 877-585-7878 NY",
+    "expected": "grubhub"
+  },
+  {
+    "descriptor": "SEAMLESS*JOESPIZZA",
+    "expected": "seamless"
+  },
+  {
+    "descriptor": "HELLOFRESH 646-846-3663 NY",
+    "expected": "hellofresh"
+  },
+  {
+    "descriptor": "BLUEAPRON 888-278-4349 NY",
+    "expected": "blue-apron"
+  },
+  {
+    "descriptor": "FACTOR 75 888-573-5727 IL",
+    "expected": "factor"
+  },
+  {
+    "descriptor": "SHIPT MEMBERSHIP 205-502-2500 AL",
+    "expected": "shipt"
+  },
+  {
+    "descriptor": "NETFLIX.COM 866-579-7172 CA",
+    "expected": "netflix"
+  },
+  {
+    "descriptor": "Netflix 1 8665797172 CA",
+    "expected": "netflix"
+  },
+  {
+    "descriptor": "SPOTIFY USA 877-778-1161 NY",
+    "expected": "spotify"
+  },
+  {
+    "descriptor": "PAYPAL *SPOTIFY 4029357733",
+    "expected": "spotify"
+  },
+  {
+    "descriptor": "Spotify Premium 877-778-1161",
+    "expected": "spotify"
+  },
+  {
+    "descriptor": "HULU 877-485-8411 CA",
+    "expected": "hulu"
+  },
+  {
+    "descriptor": "DISNEY PLUS 888-905-7888 CA",
+    "expected": "disney-plus"
+  },
+  {
+    "descriptor": "HBOMAX.COM 855-442-6629 NY",
+    "expected": "max"
+  },
+  {
+    "descriptor": "Prime Video*AB12CD3EF",
+    "expected": "amazon-prime-video"
+  },
+  {
+    "descriptor": "Amazon Prime Video*2K4FJ8",
+    "expected": "amazon-prime-video"
+  },
+  {
+    "descriptor": "GOOGLE *YouTubePremium g.co/helppay#",
+    "expected": "youtube-premium"
+  },
+  {
+    "descriptor": "GOOGLE *YouTube TV g.co/helppay#",
+    "expected": "youtube-tv"
+  },
+  {
+    "descriptor": "PARAMOUNT+ 888-277-4040 NY",
+    "expected": "paramount-plus"
+  },
+  {
+    "descriptor": "PEACOCKTV 844-736-4555 NY",
+    "expected": "peacock"
+  },
+  {
+    "descriptor": "APPLE.COM/BILL 866-712-7753 CA",
+    "expected": "apple"
+  },
+  {
+    "descriptor": "Audible*AB12CD3EF",
+    "expected": "audible"
+  },
+  {
+    "descriptor": "KINDLE UNLTD*2K4FJ8",
+    "expected": "kindle-unlimited"
+  },
+  {
+    "descriptor": "SIRIUSXM 888-635-5144 NY",
+    "expected": "siriusxm"
+  },
+  {
+    "descriptor": "CRUNCHYROLL 415-796-3560 CA",
+    "expected": "crunchyroll"
+  },
+  {
+    "descriptor": "GOOGLE *Google One g.co/helppay#",
+    "expected": "google"
+  },
+  {
+    "descriptor": "GOOGLE *Google Storage g.co/helppay#",
+    "expected": "google"
+  },
+  {
+    "descriptor": "GOOGLE *Play g.co/helppay#",
+    "expected": "google"
+  },
+  {
+    "descriptor": "MICROSOFT*365 800-642-7676 WA",
+    "expected": "microsoft"
+  },
+  {
+    "descriptor": "Microsoft*Xbox 800-642-7676 WA",
+    "expected": "xbox"
+  },
+  {
+    "descriptor": "ADOBE *CREATIVE CLOUD 408-536-6000 CA",
+    "expected": "adobe"
+  },
+  {
+    "descriptor": "DROPBOX*AB12CD3EF 415-857-6800 CA",
+    "expected": "dropbox"
+  },
+  {
+    "descriptor": "AMAZON WEB SERVICES AWS.AMAZON.CO WA",
+    "expected": "amazon-web-services"
+  },
+  {
+    "descriptor": "GITHUB INC 415-448-6673 CA",
+    "expected": "github"
+  },
+  {
+    "descriptor": "SLACK TECHNOLOGIES 415-555-1234 CA",
+    "expected": "slack"
+  },
+  {
+    "descriptor": "ZOOM.US 888-799-9666 CA",
+    "expected": "zoom"
+  },
+  {
+    "descriptor": "NOTION LABS INC 415-555-1234 CA",
+    "expected": "notion"
+  },
+  {
+    "descriptor": "OPENAI *CHATGPT SUBSCR 415-555-1234 CA",
+    "expected": "openai"
+  },
+  {
+    "descriptor": "ANTHROPIC CLAUDE 415-555-1234 CA",
+    "expected": "anthropic"
+  },
+  {
+    "descriptor": "1PASSWORD 416-555-1234 ON",
+    "expected": "1password"
+  },
+  {
+    "descriptor": "SQUARESPACE INC 646-580-3456 NY",
+    "expected": "squarespace"
+  },
+  {
+    "descriptor": "CANVA PTY LTD SYDNEY",
+    "expected": "canva"
+  },
+  {
+    "descriptor": "FIGMA INC 415-555-1234 CA",
+    "expected": "figma"
+  },
+  {
+    "descriptor": "NYTIMES*NYTIMES 800-698-4637 NY",
+    "expected": "the-new-york-times"
+  },
+  {
+    "descriptor": "WSJ 800-568-7625 NY",
+    "expected": "the-wall-street-journal"
+  },
+  {
+    "descriptor": "LINKEDIN PRE 650-687-3600 CA",
+    "expected": "linkedin"
+  },
+  {
+    "descriptor": "DUOLINGO 412-555-1234 PA",
+    "expected": "duolingo"
+  },
+  {
+    "descriptor": "PATREON* MEMBERSHIP 415-555-1234 CA",
+    "expected": "patreon"
+  },
+  {
+    "descriptor": "TARGET 00012345 BROOKLYN NY",
+    "expected": "target"
+  },
+  {
+    "descriptor": "TARGET.COM * 800-591-3869 MN",
+    "expected": "target"
+  },
+  {
+    "descriptor": "WAL-MART #2637 ATLANTA GA",
+    "expected": "walmart"
+  },
+  {
+    "descriptor": "WM SUPERCENTER #1234 HOUSTON TX",
+    "expected": "walmart"
+  },
+  {
+    "descriptor": "WALMART.COM 800-966-6546 AR",
+    "expected": "walmart"
+  },
+  {
+    "descriptor": "BEST BUY 00001234 BROOKLYN NY",
+    "expected": "best-buy"
+  },
+  {
+    "descriptor": "BESTBUYCOM806543210987 888-237-8289 MN",
+    "expected": "best-buy"
+  },
+  {
+    "descriptor": "APPLE STORE R123 NEW YORK NY",
+    "expected": "apple-store"
+  },
+  {
+    "descriptor": "IKEA BROOKLYN 718-246-4532 NY",
+    "expected": "ikea"
+  },
+  {
+    "descriptor": "DOLLAR TREE 1234 BROOKLYN NY",
+    "expected": "dollar-tree"
+  },
+  {
+    "descriptor": "DOLLAR GENERAL #12345 MEMPHIS TN",
+    "expected": "dollar-general"
+  },
+  {
+    "descriptor": "FIVE BELOW 1234 PHILADELPHIA PA",
+    "expected": "five-below"
+  },
+  {
+    "descriptor": "BARNESANDNOBLE.COM 800-843-2665 NY",
+    "expected": "barnes-and-noble"
+  },
+  {
+    "descriptor": "STAPLES 00123 BROOKLYN NY",
+    "expected": "staples"
+  },
+  {
+    "descriptor": "GAMESTOP #1234 GRAPEVINE TX",
+    "expected": "gamestop"
+  },
+  {
+    "descriptor": "MICHAELS STORES 1234 IRVING TX",
+    "expected": "michaels"
+  },
+  {
+    "descriptor": "PETSMART #1234 PHOENIX AZ",
+    "expected": "petsmart"
+  },
+  {
+    "descriptor": "PETCO 1234 SAN DIEGO CA",
+    "expected": "petco"
+  },
+  {
+    "descriptor": "CHEWY.COM 800-672-4399 FL",
+    "expected": "chewy"
+  },
+  {
+    "descriptor": "SEPHORA USA 1234 NEW YORK NY",
+    "expected": "sephora"
+  },
+  {
+    "descriptor": "ULTA #1234 BOLINGBROOK IL",
+    "expected": "ulta-beauty"
+  },
+  {
+    "descriptor": "BATH & BODY WORKS 1234 COLUMBUS OH",
+    "expected": "bath-and-body-works"
+  },
+  {
+    "descriptor": "WILLIAMS-SONOMA 1234 NEW YORK NY",
+    "expected": "williams-sonoma"
+  },
+  {
+    "descriptor": "WAYFAIR*AB12CD3EF 877-929-3247 MA",
+    "expected": "wayfair"
+  },
+  {
+    "descriptor": "REI #123 SEATTLE WA",
+    "expected": "rei"
+  },
+  {
+    "descriptor": "DICKS SPORTING GOODS 1234 PITTSBURGH PA",
+    "expected": "dicks-sporting-goods"
+  },
+  {
+    "descriptor": "7-ELEVEN 35472 BROOKLYN NY",
+    "expected": "7-eleven"
+  },
+  {
+    "descriptor": "7-ELEVEN #35472",
+    "expected": "7-eleven"
+  },
+  {
+    "descriptor": "WAWA 8167 PHILADELPHIA PA",
+    "expected": "wawa"
+  },
+  {
+    "descriptor": "SHEETZ 1234 PITTSBURGH PA",
+    "expected": "sheetz"
+  },
+  {
+    "descriptor": "DUANE READE #14297 NEW YORK NY",
+    "expected": "duane-reade"
+  },
+  {
+    "descriptor": "AMZN Mktp US*2K4FJ8",
+    "expected": "amazon"
+  },
+  {
+    "descriptor": "AMAZON.COM*1A2B3C4D5 AMZN.COM/BILL WA",
+    "expected": "amazon"
+  },
+  {
+    "descriptor": "Amazon.com*RT4Y67H90 Amzn.com/bill WA",
+    "expected": "amazon"
+  },
+  {
+    "descriptor": "AMZN Digital*2K4FJ8 888-802-3080 WA",
+    "expected": "amazon"
+  },
+  {
+    "descriptor": "Amazon Prime*1A2B3C4D5 Amzn.com/bill WA",
+    "expected": "amazon"
+  },
+  {
+    "descriptor": "EBAY O*12-34567-89012",
+    "expected": "ebay"
+  },
+  {
+    "descriptor": "EBAY COMMERCE 408-376-7400 CA",
+    "expected": "ebay"
+  },
+  {
+    "descriptor": "ETSY.COM - SOMESHOP",
+    "expected": "etsy"
+  },
+  {
+    "descriptor": "SHEIN US 800-123-4567 CA",
+    "expected": "shein"
+  },
+  {
+    "descriptor": "TEMU.COM 888-495-8368 MA",
+    "expected": "temu"
+  },
+  {
+    "descriptor": "SP SHOPIFY*SOMESTORE",
+    "expected": "shopify"
+  },
+  {
+    "descriptor": "TICKETMASTER 800-653-8000 CA",
+    "expected": "ticketmaster"
+  },
+  {
+    "descriptor": "TM *TICKETMASTER",
+    "expected": "ticketmaster"
+  },
+  {
+    "descriptor": "STUBHUB INC 866-788-2482 CA",
+    "expected": "stubhub"
+  },
+  {
+    "descriptor": "PAYPAL INST XFER",
+    "expected": "paypal"
+  },
+  {
+    "descriptor": "VENMO PAYMENT 855-812-4430 NY",
+    "expected": "venmo"
+  },
+  {
+    "descriptor": "CASH APP*JANE DOE",
+    "expected": "cash-app"
+  },
+  {
+    "descriptor": "SQUARE CASH 800-969-1940 CA",
+    "expected": "cash-app"
+  },
+  {
+    "descriptor": "CVS/PHARMACY #04562 BROOKLYN NY",
+    "expected": "cvs-pharmacy"
+  },
+  {
+    "descriptor": "CVS PHARM 04562 BROOKLYN NY",
+    "expected": "cvs-pharmacy"
+  },
+  {
+    "descriptor": "CVS 04562 BROOKLYN NY",
+    "expected": "cvs-pharmacy"
+  },
+  {
+    "descriptor": "WALGREENS #5432 CHICAGO IL",
+    "expected": "walgreens"
+  },
+  {
+    "descriptor": "WALGREENS STORE 5432 NEW YORK NY",
+    "expected": "walgreens"
+  },
+  {
+    "descriptor": "RITE AID STORE 1234 PHILADELPHIA PA",
+    "expected": "rite-aid"
+  },
+  {
+    "descriptor": "GOODRX GOLD 855-268-2822 CA",
+    "expected": "goodrx"
+  },
+  {
+    "descriptor": "CAPSULE PHARMACY NEW YORK NY",
+    "expected": "capsule-pharmacy"
+  },
+  {
+    "descriptor": "ONE MEDICAL 888-663-6331 CA",
+    "expected": "one-medical"
+  },
+  {
+    "descriptor": "QUEST DIAGNOSTICS 866-697-8378 NJ",
+    "expected": "quest-diagnostics"
+  },
+  {
+    "descriptor": "CITYMD URGENT CARE NEW YORK NY",
+    "expected": "citymd"
+  },
+  {
+    "descriptor": "WARBY PARKER 888-492-7297 NY",
+    "expected": "warby-parker"
+  },
+  {
+    "descriptor": "SHELL OIL 57444323105 BROOKLYN NY",
+    "expected": "shell"
+  },
+  {
+    "descriptor": "SHELL SERVICE STATION 1234 HOUSTON TX",
+    "expected": "shell"
+  },
+  {
+    "descriptor": "EXXONMOBIL 97654321 DALLAS TX",
+    "expected": "exxonmobil"
+  },
+  {
+    "descriptor": "EXXON 12345678 ATLANTA GA",
+    "expected": "exxonmobil"
+  },
+  {
+    "descriptor": "CHEVRON 0091234 LOS ANGELES CA",
+    "expected": "chevron"
+  },
+  {
+    "descriptor": "BP#9876543 CHICAGO IL",
+    "expected": "bp"
+  },
+  {
+    "descriptor": "SUNOCO 0123456789 PHILADELPHIA PA",
+    "expected": "sunoco"
+  },
+  {
+    "descriptor": "SPEEDWAY 01234 COLUMBUS OH",
+    "expected": "speedway"
+  },
+  {
+    "descriptor": "TESLA INC SUPERCHARGER 888-518-3752 CA",
+    "expected": "tesla-supercharger"
+  },
+  {
+    "descriptor": "CHARGEPOINT INC 888-758-4389 CA",
+    "expected": "chargepoint"
+  },
+  {
+    "descriptor": "EVGO SERVICES 877-494-3833 CA",
+    "expected": "evgo"
+  },
+  {
+    "descriptor": "AUTOZONE #1234 MEMPHIS TN",
+    "expected": "autozone"
+  },
+  {
+    "descriptor": "OREILLY AUTO 1234 SPRINGFIELD MO",
+    "expected": "oreilly-auto-parts"
+  },
+  {
+    "descriptor": "JIFFY LUBE #1234 HOUSTON TX",
+    "expected": "jiffy-lube"
+  },
+  {
+    "descriptor": "E-ZPASS REBILL 800-333-8655 NY",
+    "expected": "e-zpass"
+  },
+  {
+    "descriptor": "EZ PASS NY REBILL",
+    "expected": "e-zpass"
+  },
+  {
+    "descriptor": "SPOTHERO 844-356-8054 IL",
+    "expected": "spothero"
+  },
+  {
+    "descriptor": "PARKMOBILE 877-727-5457 GA",
+    "expected": "parkmobile"
+  },
+  {
+    "descriptor": "GEICO *AUTO 800-841-3000 DC",
+    "expected": "geico"
+  },
+  {
+    "descriptor": "PROGRESSIVE *INSURANCE 800-776-4737 OH",
+    "expected": "progressive"
+  },
+  {
+    "descriptor": "STATE FARM INSURANCE 800-782-8332 IL",
+    "expected": "state-farm"
+  },
+  {
+    "descriptor": "DELTA AIR 0062345678901 ATLANTA GA",
+    "expected": "delta-air-lines"
+  },
+  {
+    "descriptor": "DELTA AIR LINES 0062345678901",
+    "expected": "delta-air-lines"
+  },
+  {
+    "descriptor": "UNITED 01623456789012 HOUSTON TX",
+    "expected": "united-airlines"
+  },
+  {
+    "descriptor": "AMERICAN AIR0012345678901 FORT WORTH TX",
+    "expected": "american-airlines"
+  },
+  {
+    "descriptor": "SOUTHWES 5262345678901 DALLAS TX",
+    "expected": "southwest-airlines"
+  },
+  {
+    "descriptor": "JETBLUE 27923456789012 NEW YORK NY",
+    "expected": "jetblue"
+  },
+  {
+    "descriptor": "ALASKA AIR 0272345678901 SEATTLE WA",
+    "expected": "alaska-airlines"
+  },
+  {
+    "descriptor": "SPIRIT AIRL 4872345678901 MIRAMAR FL",
+    "expected": "spirit-airlines"
+  },
+  {
+    "descriptor": "FRONTIER 4222345678901 DENVER CO",
+    "expected": "frontier-airlines"
+  },
+  {
+    "descriptor": "EXPEDIA 72345678901234 EXPEDIA.COM WA",
+    "expected": "expedia"
+  },
+  {
+    "descriptor": "BOOKING.COM HOTEL 888-850-3958",
+    "expected": "booking-com"
+  },
+  {
+    "descriptor": "PRICELINE.COM 800-774-2354 CT",
+    "expected": "priceline"
+  },
+  {
+    "descriptor": "AIRBNB * HMABCDEFGH AIRBNB.COM CA",
+    "expected": "airbnb"
+  },
+  {
+    "descriptor": "AIRBNB INC 415-800-5959 CA",
+    "expected": "airbnb"
+  },
+  {
+    "descriptor": "VRBO HOMEAWAY 877-228-3145 TX",
+    "expected": "vrbo"
+  },
+  {
+    "descriptor": "CLEAR SECURE 855-253-2763 NY",
+    "expected": "clear"
+  },
+  {
+    "descriptor": "GREYHOUND LINES 214-849-8100 TX",
+    "expected": "greyhound"
+  },
+  {
+    "descriptor": "MEGABUS US 877-462-6342 NJ",
+    "expected": "megabus"
+  },
+  {
+    "descriptor": "MARRIOTT HOTELS 123 NASHVILLE TN",
+    "expected": "marriott"
+  },
+  {
+    "descriptor": "MARRIOTT INTL 301-380-3000 MD",
+    "expected": "marriott"
+  },
+  {
+    "descriptor": "HILTON GARDEN INN 4567 AUSTIN TX",
+    "expected": "hilton"
+  },
+  {
+    "descriptor": "HILTON HOTELS 1234 CHICAGO IL",
+    "expected": "hilton"
+  },
+  {
+    "descriptor": "HYATT PLACE NEW YORK NY",
+    "expected": "hyatt"
+  },
+  {
+    "descriptor": "HOLIDAY INN EXPRESS DENVER CO",
+    "expected": "holiday-inn"
+  },
+  {
+    "descriptor": "MOTEL 6 #1234 AUSTIN TX",
+    "expected": "motel-6"
+  },
+  {
+    "descriptor": "BEST WESTERN PLUS 1234 PHOENIX AZ",
+    "expected": "best-western"
+  },
+  {
+    "descriptor": "SHERATON HOTEL 1234 BOSTON MA",
+    "expected": "sheraton"
+  },
+  {
+    "descriptor": "COURTYARD BY MARRIOTT 1234 DALLAS TX",
+    "expected": "courtyard-by-marriott"
+  },
+  {
+    "descriptor": "HAMPTON INN SUITES 1234 ORLANDO FL",
+    "expected": "hampton-inn"
+  },
+  {
+    "descriptor": "LA QUINTA INN 1234 SAN ANTONIO TX",
+    "expected": "la-quinta"
+  },
+  {
+    "descriptor": "THE RITZ-CARLTON 1234 NEW YORK NY",
+    "expected": "the-ritz-carlton"
+  },
+  {
+    "descriptor": "PLANET FIT CLUB FEES 844-880-7180 NH",
+    "expected": "planet-fitness"
+  },
+  {
+    "descriptor": "PLANET FITNESS 1234 BROOKLYN NY",
+    "expected": "planet-fitness"
+  },
+  {
+    "descriptor": "EQUINOX FITNESS #112 NEW YORK NY",
+    "expected": "equinox"
+  },
+  {
+    "descriptor": "LA FITNESS 949-255-7200 CA",
+    "expected": "la-fitness"
+  },
+  {
+    "descriptor": "24 HOUR FITNESS USA 800-432-6348 CA",
+    "expected": "24-hour-fitness"
+  },
+  {
+    "descriptor": "CRUNCH FITNESS 1234 BROOKLYN NY",
+    "expected": "crunch-fitness"
+  },
+  {
+    "descriptor": "ORANGETHEORY 1234 BROOKLYN NY",
+    "expected": "orangetheory-fitness"
+  },
+  {
+    "descriptor": "BARRYS BOOTCAMP NEW YORK NY",
+    "expected": "barrys"
+  },
+  {
+    "descriptor": "SOULCYCLE 1234 NEW YORK NY",
+    "expected": "soulcycle"
+  },
+  {
+    "descriptor": "PELOTON INTERACTIVE 866-679-9129 NY",
+    "expected": "peloton"
+  },
+  {
+    "descriptor": "CLASSPASS 646-588-0144 NY",
+    "expected": "classpass"
+  },
+  {
+    "descriptor": "BLINK FITNESS 1234 BROOKLYN NY",
+    "expected": "blink-fitness"
+  },
+  {
+    "descriptor": "NYSC 1234 NEW YORK NY",
+    "expected": "new-york-sports-club"
+  },
+  {
+    "descriptor": "STRAVA INC 415-555-1234 CA",
+    "expected": "strava"
+  },
+  {
+    "descriptor": "WHOOP INC 617-670-1074 MA",
+    "expected": "whoop"
+  },
+  {
+    "descriptor": "VERIZON WRLS MY ACCT VE 800-922-0204 FL",
+    "expected": "verizon"
+  },
+  {
+    "descriptor": "VZ WIRELESS VE 800-922-0204 FL",
+    "expected": "verizon"
+  },
+  {
+    "descriptor": "VERIZON WIRELESS 800-922-0204 FL",
+    "expected": "verizon"
+  },
+  {
+    "descriptor": "ATT*BILL PAYMENT 800-288-2020 TX",
+    "expected": "atandt"
+  },
+  {
+    "descriptor": "AT&T WIRELESS 800-331-0500 TX",
+    "expected": "atandt"
+  },
+  {
+    "descriptor": "T-MOBILE*AUTO PAY 800-937-8997 WA",
+    "expected": "t-mobile"
+  },
+  {
+    "descriptor": "TMOBILE*POSTPAID 800-937-8997 WA",
+    "expected": "t-mobile"
+  },
+  {
+    "descriptor": "MINT MOBILE 800-683-7392 CA",
+    "expected": "mint-mobile"
+  },
+  {
+    "descriptor": "VISIBLE WIRELESS 888-294-6804 CO",
+    "expected": "visible"
+  },
+  {
+    "descriptor": "GOOGLE *FI g.co/helppay#",
+    "expected": "google-fi"
+  },
+  {
+    "descriptor": "SPECTRUM 855-707-7328 MO",
+    "expected": "spectrum"
+  },
+  {
+    "descriptor": "COMCAST / XFINITY 800-266-2278 PA",
+    "expected": "xfinity"
+  },
+  {
+    "descriptor": "OPTIMUM 7891234 866-200-7273 NY",
+    "expected": "optimum"
+  },
+  {
+    "descriptor": "VERIZON FIOS 800-837-4966 NY",
+    "expected": "verizon-fios"
+  },
+  {
+    "descriptor": "COX COMM 1234 ATLANTA GA",
+    "expected": "cox-communications"
+  },
+  {
+    "descriptor": "STARLINK INTERNET 800-555-1234 CA",
+    "expected": "starlink"
+  },
+  {
+    "descriptor": "CON ED OF NY 800-752-6633 NY",
+    "expected": "con-edison"
+  },
+  {
+    "descriptor": "CONED 800-752-6633 NY",
+    "expected": "con-edison"
+  },
+  {
+    "descriptor": "NATIONAL GRID NY 800-930-5003 NY",
+    "expected": "national-grid"
+  },
+  {
+    "descriptor": "PG&E 800-743-5000 CA",
+    "expected": "pgande"
+  },
+  {
+    "descriptor": "PSEG 800-436-7734 NJ",
+    "expected": "pseandg"
+  },
+  {
+    "descriptor": "DUKE ENERGY PAYMENT 800-777-9898 NC",
+    "expected": "duke-energy"
+  },
+  {
+    "descriptor": "SO CAL EDISON 800-655-4555 CA",
+    "expected": "southern-california-edison"
+  },
+  {
+    "descriptor": "FPL 800-226-3545 FL",
+    "expected": "florida-power-and-light"
+  },
+  {
+    "descriptor": "COMED 800-334-7661 IL",
+    "expected": "comed"
+  },
+  {
+    "descriptor": "NYC WATER BOARD 718-595-7000 NY",
+    "expected": "nyc-water-board"
+  },
+  {
+    "descriptor": "RING MONTHLY 800-656-1918 CA",
+    "expected": "ring"
+  },
+  {
+    "descriptor": "SIMPLISAFE 888-957-4675 MA",
+    "expected": "simplisafe"
+  },
+  {
+    "descriptor": "ADT SECURITY 800-238-2727 FL",
+    "expected": "adt"
+  },
+  {
+    "descriptor": "AMC ONLINE 8887 LEAWOOD KS",
+    "expected": "amc-theatres"
+  },
+  {
+    "descriptor": "AMC EMPIRE 25 NEW YORK NY",
+    "expected": "amc-theatres"
+  },
+  {
+    "descriptor": "REGAL CINEMAS 1234 KNOXVILLE TN",
+    "expected": "regal-cinemas"
+  },
+  {
+    "descriptor": "CINEMARK THEATRES 1234 PLANO TX",
+    "expected": "cinemark"
+  },
+  {
+    "descriptor": "ALAMO DRAFTHOUSE BROOKLYN NY",
+    "expected": "alamo-drafthouse"
+  },
+  {
+    "descriptor": "FANDANGO.COM 866-857-5191 CA",
+    "expected": "fandango"
+  },
+  {
+    "descriptor": "DAVE & BUSTERS #123 DALLAS TX",
+    "expected": "dave-and-busters"
+  },
+  {
+    "descriptor": "TOPGOLF 1234 DALLAS TX",
+    "expected": "topgolf"
+  },
+  {
+    "descriptor": "STEAMGAMES.COM 4259522985 WA",
+    "expected": "steam"
+  },
+  {
+    "descriptor": "PLAYSTATION NETWORK 800-345-7669 CA",
+    "expected": "playstation"
+  },
+  {
+    "descriptor": "NINTENDO CD123456789 WA",
+    "expected": "nintendo"
+  },
+  {
+    "descriptor": "XBOX GAME PASS 800-642-7676 WA",
+    "expected": "xbox"
+  },
+  {
+    "descriptor": "MSG ENTERTAINMENT NEW YORK NY",
+    "expected": "madison-square-garden"
+  },
+  {
+    "descriptor": "BARCLAYS CTR BROOKLYN NY",
+    "expected": "barclays-center"
+  },
+  {
+    "descriptor": "THE MET MUSEUM NEW YORK NY",
+    "expected": "the-metropolitan-museum-of-art"
+  },
+  {
+    "descriptor": "LIVENATION 800-653-8000 CA",
+    "expected": "live-nation"
+  },
+  {
+    "descriptor": "THE HOME DEPOT #1234 BROOKLYN NY",
+    "expected": "the-home-depot"
+  },
+  {
+    "descriptor": "HOMEDEPOT.COM 800-430-3376 GA",
+    "expected": "the-home-depot"
+  },
+  {
+    "descriptor": "HOME DEPOT 6543 QUEENS NY",
+    "expected": "the-home-depot"
+  },
+  {
+    "descriptor": "LOWES #02345*",
+    "expected": "lowes"
+  },
+  {
+    "descriptor": "LOWES HOME IMPROVEMENT 1234 CHARLOTTE NC",
+    "expected": "lowes"
+  },
+  {
+    "descriptor": "ACE HDWE 12345 BROOKLYN NY",
+    "expected": "ace-hardware"
+  },
+  {
+    "descriptor": "HARBOR FREIGHT TOOLS 1234 PHOENIX AZ",
+    "expected": "harbor-freight"
+  },
+  {
+    "descriptor": "SHERWIN WILLIAMS 701234 CLEVELAND OH",
+    "expected": "sherwin-williams"
+  },
+  {
+    "descriptor": "FLOOR AND DECOR 1234 ATLANTA GA",
+    "expected": "floor-and-decor"
+  },
+  {
+    "descriptor": "TASKRABBIT 844-340-8275 CA",
+    "expected": "taskrabbit"
+  },
+  {
+    "descriptor": "U-HAUL MOVING & STORAGE 1234 BROOKLYN NY",
+    "expected": "u-haul"
+  },
+  {
+    "descriptor": "PUBLIC STORAGE 12345 BROOKLYN NY",
+    "expected": "public-storage"
+  },
+  {
+    "descriptor": "EXTRA SPACE STORAGE 1234 BROOKLYN NY",
+    "expected": "extra-space-storage"
+  },
+  {
+    "descriptor": "NIKE.COM 800-806-6453 OR",
+    "expected": "nike"
+  },
+  {
+    "descriptor": "NIKE STORE 1234 NEW YORK NY",
+    "expected": "nike"
+  },
+  {
+    "descriptor": "ADIDAS US 1234 NEW YORK NY",
+    "expected": "adidas"
+  },
+  {
+    "descriptor": "LULULEMON ATHLETICA 123 NEW YORK NY",
+    "expected": "lululemon"
+  },
+  {
+    "descriptor": "OLD NAVY US 5678 BROOKLYN NY",
+    "expected": "old-navy"
+  },
+  {
+    "descriptor": "GAP US 1234 NEW YORK NY",
+    "expected": "gap"
+  },
+  {
+    "descriptor": "BANANA REPUBLIC US 1234 NEW YORK NY",
+    "expected": "banana-republic"
+  },
+  {
+    "descriptor": "J CREW #123 NEW YORK NY",
+    "expected": "j-crew"
+  },
+  {
+    "descriptor": "UNIQLO USA LLC NEW YORK NY",
+    "expected": "uniqlo"
+  },
+  {
+    "descriptor": "H&M 0123 NEW YORK NY",
+    "expected": "handm"
+  },
+  {
+    "descriptor": "ZARA USA 5678 NY",
+    "expected": "zara"
+  },
+  {
+    "descriptor": "NORDSTROM RACK #432 CHICAGO IL",
+    "expected": "nordstrom"
+  },
+  {
+    "descriptor": "MACYS .COM 800-289-6229 OH",
+    "expected": "macys"
+  },
+  {
+    "descriptor": "MACYS 0123 NEW YORK NY",
+    "expected": "macys"
+  },
+  {
+    "descriptor": "KOHLS #1234 MILWAUKEE WI",
+    "expected": "kohls"
+  },
+  {
+    "descriptor": "TJMAXX #1234 BROOKLYN NY",
+    "expected": "tj-maxx"
+  },
+  {
+    "descriptor": "MARSHALLS #1234 BROOKLYN NY",
+    "expected": "marshalls"
+  },
+  {
+    "descriptor": "ROSS STORES #1234 LOS ANGELES CA",
+    "expected": "ross-dress-for-less"
+  },
+  {
+    "descriptor": "BURLINGTON STORES 1234 BROOKLYN NY",
+    "expected": "burlington"
+  },
+  {
+    "descriptor": "FOOTLOCKER 1234 NEW YORK NY",
+    "expected": "foot-locker"
+  },
+  {
+    "descriptor": "AMERICAN EAGLE OUTFTR 1234 PITTSBURGH PA",
+    "expected": "american-eagle"
+  },
+  {
+    "descriptor": "ABERCROMBIE & FITCH 1234 COLUMBUS OH",
+    "expected": "abercrombie-and-fitch"
+  },
+  {
+    "descriptor": "URBAN OUTFITTERS 1234 PHILADELPHIA PA",
+    "expected": "urban-outfitters"
+  },
+  {
+    "descriptor": "ANTHROPOLOGIE 1234 PHILADELPHIA PA",
+    "expected": "anthropologie"
+  },
+  {
+    "descriptor": "EVERLANE 415-555-1234 CA",
+    "expected": "everlane"
+  },
+  {
+    "descriptor": "PATAGONIA 800-638-6464 CA",
+    "expected": "patagonia"
+  },
+  {
+    "descriptor": "THE NORTH FACE 1234 DENVER CO",
+    "expected": "the-north-face"
+  },
+  {
+    "descriptor": "LEVI STRAUSS 1234 SAN FRANCISCO CA",
+    "expected": "levis"
+  },
+  {
+    "descriptor": "MADEWELL 1234 NEW YORK NY",
+    "expected": "madewell"
+  },
+  {
+    "descriptor": "STITCH FIX 844-386-3850 CA",
+    "expected": "stitch-fix"
+  },
+  {
+    "descriptor": "ALLBIRDS 888-963-8944 CA",
+    "expected": "allbirds"
+  },
+  {
+    "descriptor": "POS DEBIT 1234",
+    "expected": null
+  },
+  {
+    "descriptor": "CHECK 1052",
+    "expected": null
+  },
+  {
+    "descriptor": "ATM WITHDRAWAL 000123",
+    "expected": null
+  },
+  {
+    "descriptor": "ONLINE TRANSFER TO SAVINGS",
+    "expected": null
+  },
+  {
+    "descriptor": "INTEREST PAYMENT",
+    "expected": null
+  },
+  {
+    "descriptor": "MONTHLY MAINTENANCE FEE",
+    "expected": null
+  },
+  {
+    "descriptor": "WIRE TRANSFER FEE",
+    "expected": null
+  },
+  {
+    "descriptor": "CASH DEPOSIT 567890",
+    "expected": null
+  },
+  {
+    "descriptor": "MOBILE DEPOSIT 123456",
+    "expected": null
+  },
+  {
+    "descriptor": "OVERDRAFT FEE",
+    "expected": null
+  },
+  {
+    "descriptor": "FOREIGN TRANSACTION FEE",
+    "expected": null
+  },
+  {
+    "descriptor": "RETURNED ITEM FEE",
+    "expected": null
+  },
+  {
+    "descriptor": "DIRECT DEP EMPLOYER PAYROLL",
+    "expected": null
+  },
+  {
+    "descriptor": "IRS USATAXPYMT 123456789",
+    "expected": null
+  },
+  {
+    "descriptor": "NYS DMV 518-486-9786 NY",
+    "expected": null
+  },
+  {
+    "descriptor": "NYC PARKING VIOLATION 212-639-9675 NY",
+    "expected": null
+  },
+  {
+    "descriptor": "SUNNY NAILS BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "TONY'S BARBER SHOP BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "LUCKY LAUNDROMAT 123 BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "MAIN ST DRY CLEANERS QUEENS NY",
+    "expected": null
+  },
+  {
+    "descriptor": "BROOKLYN TATTOO BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "CORNER SMOKE SHOP BRONX NY",
+    "expected": null
+  },
+  {
+    "descriptor": "DR SMITH DDS 718-555-1234 NY",
+    "expected": null
+  },
+  {
+    "descriptor": "SQ *MIKES BIKE SHOP BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "TST* THE LOCAL TAVERN BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "GREEN GARDEN CHINESE RESTAURANT QUEENS NY",
+    "expected": null
+  },
+  {
+    "descriptor": "BIG APPLE DELI GROCERY NEW YORK NY",
+    "expected": null
+  },
+  {
+    "descriptor": "SUNRISE DINER 718-555-9876 NY",
+    "expected": null
+  },
+  {
+    "descriptor": "ACME PLUMBING SUPPLY CO",
+    "expected": null
+  },
+  {
+    "descriptor": "HAPPY FEET PODIATRY 212-555-4321 NY",
+    "expected": null
+  },
+  {
+    "descriptor": "GOLDEN DRAGON TAKEOUT BROOKLYN NY",
+    "expected": null
+  },
+  {
+    "descriptor": "VILLAGE VET CLINIC BROOKLYN NY",
+    "expected": null
+  }
+]
