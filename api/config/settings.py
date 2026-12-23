@@ -30,6 +30,17 @@ MIDDLEWARE = [
 ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "config.wsgi.application"
 
+# DATABASE_URL wins. In AWS the ECS task gets the parts as separate secrets, so assemble it.
+if "DATABASE_URL" not in env.ENVIRON and env("DB_HOST", default=None):
+    from core.db_url import build as _build_db_url
+
+    env.ENVIRON["DATABASE_URL"] = _build_db_url(
+        host=env("DB_HOST"),
+        port=env("DB_PORT", default=None),
+        name=env("DB_NAME", default="merchantmatch"),
+        user=env("DB_USER"),
+        password=env("DB_PASSWORD"),
+    )
 DATABASES = {
     "default": env.db(
         "DATABASE_URL",

@@ -1,0 +1,13 @@
+{
+  "app": ".venv/bin/python app.py",
+  "context": {
+    "@aws-cdk/aws-ecs:removeDefaultDeploymentAlarm": true,
+    "@aws-cdk/aws-rds:auroraClusterChangeScopeOfInstanceParameterGroupWithEachParameters": true,
+    "@aws-cdk/aws-rds:preventRenderingDeprecatedCredentials": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "availability-zones:account=123456789012:region=us-east-1": [
+      "us-east-1a",
+      "us-east-1b"
+    ]
+  }
+}

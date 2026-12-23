@@ -64,8 +64,25 @@ jobs:
       - run: npm run build
 
   infra:
-    name: Infra (CDK synth)
+    name: Infra (CDK assertions + synth)
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: infra
+    env:
+      CDK_DEFAULT_ACCOUNT: "123456789012"
+      CDK_DEFAULT_REGION: us-east-1
     steps:
       - uses: actions/checkout@v4
-      - run: echo "pending (added with the CDK stack)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: infra/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: pip install -r requirements.txt
+      - run: pytest -q -p no:cacheprovider tests
+      - run: npx --yes aws-cdk@2 synth --app "python app.py" --quiet
+      - run: test -f cdk.out/MerchantMatchStack.template.json
