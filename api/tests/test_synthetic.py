@@ -43,3 +43,12 @@ def test_generate_traffic_spreads_dates(catalog):
     assert span.days >= 7
     assert qs.filter(method="unmatched").count() >= 30
     assert qs.filter(method__in=["exact", "trigram"]).count() >= 150
+
+
+def test_aliases_are_realistic_truncations_not_initials():
+    from merchants.synthetic import aliases_for
+
+    aliases = aliases_for("GOLDEN FORK DINER", random.Random(0))
+    assert "GOLDEN FORK DINER" in aliases
+    assert "GOLDEN FORK" in aliases  # statement truncation drops the trailing word
+    assert all(len(a.replace(" ", "")) >= 6 for a in aliases), aliases  # no "GOLDEN FD" magnets

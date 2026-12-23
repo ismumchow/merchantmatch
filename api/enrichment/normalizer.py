@@ -51,7 +51,7 @@ def _strip_domains(text: str, removed: list[str]) -> str:
         if rules.DOMAIN_TOKEN.search(tok):
             if i == 0:
                 # The merchant *is* the domain (BOOKING.COM): keep the stem.
-                stem = re.sub(r"^(?:HTTPS?://)?(?:WWW\.)?", "", tok).split(".")[0]
+                stem = re.sub(r"^(?:HTTPS?(?:://)?)?(?:WWW\.)?", "", tok).split(".")[0]
                 removed.append(tok)
                 if stem:
                     kept.append(stem)
@@ -94,21 +94,31 @@ def _extract_location(text: str, removed: list[str]) -> tuple[str, str | None, s
     return " ".join(body), city, state
 
 
+_ALPHA_THEN_DIGITS = re.compile(r"^([A-Z]{3,})(\d{5,})$")
+_NON_ALNUM = re.compile(r"[^A-Z0-9]")
+
+
 def _looks_like_txn_id(tok: str) -> bool:
-    core = tok.strip(rules.EDGE_PUNCT)
+    core = _NON_ALNUM.sub("", tok)
     if not core:
         return False
+    if core.isdigit():
+        # "32784", "12-34567-89012"
+        return len(core) >= rules.NUMERIC_MIN_LEN
     digits = sum(ch.isdigit() for ch in core)
     letters = sum(ch.isalpha() for ch in core)
-    if core.isdigit():
-        return len(core) >= rules.NUMERIC_MIN_LEN
     return digits >= 2 and letters >= 1 and len(core) >= rules.TXN_ID_MIN_LEN
 
 
 def _strip_txn_ids(text: str, removed: list[str]) -> str:
     kept = []
     for tok in text.split():
-        if _looks_like_txn_id(tok):
+        glued = _ALPHA_THEN_DIGITS.match(tok)
+        if glued:
+            # "BESTBUYCOM806543210987": a name with the reference number glued on.
+            kept.append(glued.group(1))
+            removed.append(glued.group(2))
+        elif _looks_like_txn_id(tok):
             removed.append(tok)
         else:
             kept.append(tok)
@@ -124,6 +134,8 @@ def normalize(raw: str) -> Normalized:
     removed: list[str] = []
     text = _fold(raw or "")
     text = _strip_prefixes(text, removed)
+    # Any remaining '*' is a field separator ("Audible*AB12CD3EF", "ATT*BILL PAYMENT").
+    text = text.replace("*", " ")
     text = _strip_domains(text, removed)
     text = _strip_pattern(rules.PHONE, text, removed)
     text = _strip_pattern(rules.STORE_NUMBER, text, removed)

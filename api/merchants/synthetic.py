@@ -140,10 +140,11 @@ def merchant_names(count: int, seed: int) -> Iterator[tuple[str, str]]:
 
 
 def aliases_for(name: str, rng: random.Random) -> list[str]:
+    """Statement forms of a name: as-is, with a legal suffix, truncated, and vowel-dropped."""
     words = name.split()
     out = [name, f"{name} {rng.choice(['INC', 'LLC', 'CO'])}"]
-    if len(words) >= 2:
-        out.append(words[0] + " " + "".join(w[0] for w in words[1:]))
+    if len(words) >= 3:
+        out.append(" ".join(words[:-1]))
     out.append(" ".join(w[0] + "".join(c for c in w[1:] if c not in "AEIOU") for w in words))
     seen: list[str] = []
     for a in out:

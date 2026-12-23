@@ -32,19 +32,36 @@ def _exact(text: str) -> MatchResult | None:
     )
 
 
+CANDIDATES = 5
+MIN_PREFIX_ALIAS_LEN = 4
+
+
+def _leads(text: str, alias: str) -> bool:
+    """True when the alias is the whole leading phrase of the text, on a word boundary."""
+    return len(alias) >= MIN_PREFIX_ALIAS_LEN and (text == alias or text.startswith(alias + " "))
+
+
 def _trigram(text: str) -> MatchResult | None:
     # `trigram_similar` compiles to `alias % text`, which the GIN index serves using the
-    # per-connection similarity threshold set in apps.py. We rank the survivors and only
-    # accept the best one if it clears the stricter accept threshold.
-    best = (
+    # per-connection similarity threshold set in apps.py. We rank the survivors by
+    # similarity, then apply one domain rule: the leading tokens of a descriptor name the
+    # merchant of record ("DOORDASH CHIPOTLE" is a DoorDash charge), so an alias that is
+    # the leading phrase wins over a longer alias with a higher raw score.
+    candidates = list(
         MerchantAlias.objects.select_related("merchant")
         .filter(alias__trigram_similar=text)
         .annotate(score=TrigramSimilarity("alias", text))
-        .order_by("-score", "id")
-        .first()
+        .order_by("-score", "id")[:CANDIDATES]
     )
-    if best is None or best.score < settings.MATCH_ACCEPT_THRESHOLD:
+    if not candidates:
         return None
+    leading = [c for c in candidates if _leads(text, c.alias)]
+    if leading:
+        best = max(leading, key=lambda c: len(c.alias))
+    else:
+        best = candidates[0]
+        if best.score < settings.MATCH_ACCEPT_THRESHOLD:
+            return None
     return MatchResult(
         merchant=best.merchant,
         method=Method.TRIGRAM,

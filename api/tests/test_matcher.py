@@ -3,6 +3,7 @@ from django.db import connection
 from django.test.utils import CaptureQueriesContext
 
 from enrichment.matcher import match
+from merchants.models import MerchantAlias
 
 
 @pytest.mark.django_db
@@ -39,3 +40,18 @@ def test_similarity_threshold_applied_per_connection(settings):
     with connection.cursor() as cur:
         cur.execute("SHOW pg_trgm.similarity_threshold")
         assert float(cur.fetchone()[0]) == pytest.approx(0.35)
+
+
+@pytest.mark.django_db
+def test_leading_alias_beats_equal_or_higher_similarity(catalog):
+    # Merchant-of-record convention: the leading tokens name who charged the card.
+    assert match("DOORDASH CHIPOTLE").merchant == catalog["doordash"]
+    assert match("UBER EATS PENDING").merchant == catalog["uber-eats"]
+    r = match("SPOTIFY PREMIUM FAMILY")
+    assert r.merchant == catalog["spotify"] and r.method == "trigram"
+
+
+@pytest.mark.django_db
+def test_short_alias_is_not_a_prefix_match(catalog):
+    MerchantAlias.objects.create(merchant=catalog["uber"], alias="UBR")
+    assert match("UBR MOUNTAIN SUPPLY WAREHOUSE").method == "unmatched"

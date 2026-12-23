@@ -36,8 +36,8 @@ PLATFORM_PREFIXES: list[tuple[re.Pattern[str], str]] = [
         (r"^AMZN MKTP US\*?\s*", "AMAZON "),
         (r"^AMAZON\.COM\*?\s*", "AMAZON "),
         (r"^AMZN\.COM(?:/BILL)?\s*", "AMAZON "),
-        (r"^UBER \*\s*", "UBER "),
-        (r"^LYFT \*\s*", "LYFT "),
+        (r"^UBER ?\*\s*", "UBER "),
+        (r"^LYFT ?\*\s*", "LYFT "),
         (r"^DD \*DOORDASH\s*", "DOORDASH "),
         (r"^DD \*\s*", "DOORDASH "),
         (r"^DOORDASH\*\s*", "DOORDASH "),
@@ -48,7 +48,8 @@ PLATFORM_PREFIXES: list[tuple[re.Pattern[str], str]] = [
 ]
 
 # A token that is a URL or domain (support links, billing pages).
-DOMAIN_TOKEN = re.compile(r"(?:HTTPS?://|WWW\.|\.COM\b|\.NET\b|\.ORG\b|\.CO/|\bG\.CO/)")
+# `HTTPSINSTACAR` is a URL truncated by the card network; still a URL.
+DOMAIN_TOKEN = re.compile(r"(?:^HTTPS?|WWW\.|\.COM\b|\.NET\b|\.ORG\b|\.CO/|\bG\.CO/)")
 
 PHONE = re.compile(r"(?<!\d)(?:1[-. ]?)?\(?\d{3}\)?[-. ]?\d{3}[-. ]?\d{4}(?!\d)")
 

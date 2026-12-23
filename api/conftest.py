@@ -32,6 +32,9 @@ def catalog(db):
         ("Uber Eats", "uber-eats", "rideshare", ["UBER EATS"]),
         ("Spotify", "spotify", "streaming", ["SPOTIFY", "SPOTIFY USA"]),
         ("Trader Joe's", "trader-joes", "groceries", ["TRADER JOES", "TRADER JOE'S"]),
+        # Chipotle deliberately precedes DoorDash so an id tie-break would pick Chipotle.
+        ("Chipotle Mexican Grill", "chipotle-mexican-grill", "groceries", ["CHIPOTLE"]),
+        ("DoorDash", "doordash", "groceries", ["DOORDASH"]),
     ]
     out = {}
     for name, slug, cat, aliases in spec:
