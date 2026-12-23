@@ -2,6 +2,9 @@
 
 from dataclasses import dataclass
 
+from django.conf import settings
+from django.contrib.postgres.search import TrigramSimilarity
+
 from merchants.models import Merchant, MerchantAlias
 
 from .models import EnrichmentRequest
@@ -29,7 +32,28 @@ def _exact(text: str) -> MatchResult | None:
     )
 
 
+def _trigram(text: str) -> MatchResult | None:
+    # `trigram_similar` compiles to `alias % text`, which the GIN index serves using the
+    # per-connection similarity threshold set in apps.py. We rank the survivors and only
+    # accept the best one if it clears the stricter accept threshold.
+    best = (
+        MerchantAlias.objects.select_related("merchant")
+        .filter(alias__trigram_similar=text)
+        .annotate(score=TrigramSimilarity("alias", text))
+        .order_by("-score", "id")
+        .first()
+    )
+    if best is None or best.score < settings.MATCH_ACCEPT_THRESHOLD:
+        return None
+    return MatchResult(
+        merchant=best.merchant,
+        method=Method.TRIGRAM,
+        confidence=round(float(best.score), 3),
+        matched_alias=best.alias,
+    )
+
+
 def match(text: str) -> MatchResult:
     if not text:
         return UNMATCHED
-    return _exact(text) or UNMATCHED
+    return _exact(text) or _trigram(text) or UNMATCHED
