@@ -39,3 +39,18 @@ def catalog(db):
         MerchantAlias.objects.bulk_create([MerchantAlias(merchant=m, alias=a) for a in aliases])
         out[slug] = m
     return out
+
+
+@pytest.fixture
+def api_key(db):
+    from core.models import ApiKey
+
+    return ApiKey.generate("test")
+
+
+@pytest.fixture
+def auth_client(api_key):
+    _, plaintext = api_key
+    client = APIClient()
+    client.credentials(HTTP_X_API_KEY=plaintext)
+    return client

@@ -18,3 +18,10 @@ class HealthView(APIView):
                 status=status.HTTP_503_SERVICE_UNAVAILABLE,
             )
         return Response({"status": "ok", "database": "ok"})
+
+
+class WhoAmIView(APIView):
+    """Lets a client (the dashboard) check that its stored key is valid."""
+
+    def get(self, request):
+        return Response({"key": request.auth.prefix, "name": request.auth.name})
