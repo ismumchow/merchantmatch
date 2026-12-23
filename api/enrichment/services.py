@@ -21,13 +21,14 @@ def _run(raw: str) -> tuple[Normalized, MatchResult, int]:
     return normalized, result, latency_ms
 
 
-def _build(
+def prepare(
     raw: str,
     *,
-    amount: Decimal | None,
-    api_key: ApiKey | None,
-    created_at: datetime | None,
+    amount: Decimal | None = None,
+    api_key: ApiKey | None = None,
+    created_at: datetime | None = None,
 ) -> EnrichmentRequest:
+    """Run the pipeline and return an unsaved request row."""
     normalized, result, latency_ms = _run(raw)
     row = EnrichmentRequest(
         raw_descriptor=raw,
@@ -56,13 +57,13 @@ def enrich(
     api_key: ApiKey | None = None,
     created_at: datetime | None = None,
 ) -> EnrichmentRequest:
-    row = _build(raw, amount=amount, api_key=api_key, created_at=created_at)
+    row = prepare(raw, amount=amount, api_key=api_key, created_at=created_at)
     row.save()
     return row
 
 
 def enrich_batch(raws: list[str], *, api_key: ApiKey | None = None) -> list[EnrichmentRequest]:
-    rows = [_build(raw, amount=None, api_key=api_key, created_at=None) for raw in raws]
+    rows = [prepare(raw, api_key=api_key) for raw in raws]
     with transaction.atomic():
         EnrichmentRequest.objects.bulk_create(rows)
     return rows
