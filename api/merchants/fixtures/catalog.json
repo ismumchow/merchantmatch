@@ -1,0 +1,4874 @@
+{
+  "categories": [
+    {
+      "name": "Coffee",
+      "slug": "coffee"
+    },
+    {
+      "name": "Restaurants",
+      "slug": "restaurants"
+    },
+    {
+      "name": "Fast Food",
+      "slug": "fast-food"
+    },
+    {
+      "name": "Groceries",
+      "slug": "groceries"
+    },
+    {
+      "name": "Rideshare",
+      "slug": "rideshare"
+    },
+    {
+      "name": "Food Delivery",
+      "slug": "food-delivery"
+    },
+    {
+      "name": "Streaming",
+      "slug": "streaming"
+    },
+    {
+      "name": "Software & Cloud",
+      "slug": "software-and-cloud"
+    },
+    {
+      "name": "Retail",
+      "slug": "retail"
+    },
+    {
+      "name": "Online Marketplace",
+      "slug": "online-marketplace"
+    },
+    {
+      "name": "Pharmacy",
+      "slug": "pharmacy"
+    },
+    {
+      "name": "Gas & Auto",
+      "slug": "gas-and-auto"
+    },
+    {
+      "name": "Travel & Airlines",
+      "slug": "travel-and-airlines"
+    },
+    {
+      "name": "Hotels",
+      "slug": "hotels"
+    },
+    {
+      "name": "Fitness",
+      "slug": "fitness"
+    },
+    {
+      "name": "Telecom",
+      "slug": "telecom"
+    },
+    {
+      "name": "Utilities",
+      "slug": "utilities"
+    },
+    {
+      "name": "Entertainment",
+      "slug": "entertainment"
+    },
+    {
+      "name": "Home Improvement",
+      "slug": "home-improvement"
+    },
+    {
+      "name": "Clothing",
+      "slug": "clothing"
+    }
+  ],
+  "merchants": [
+    {
+      "name": "Starbucks",
+      "slug": "starbucks",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STARBUCKS",
+        "STARBUCKS STORE",
+        "STARBUCKS COFFEE",
+        "SBUX"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "slug": "dunkin",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DUNKIN",
+        "DUNKIN DONUTS",
+        "DUNKIN'"
+      ]
+    },
+    {
+      "name": "Blue Bottle Coffee",
+      "slug": "blue-bottle-coffee",
+      "category": "coffee",
+      "city": "Oakland",
+      "state": "CA",
+      "aliases": [
+        "BLUE BOTTLE COFFEE",
+        "BLUE BOTTLE COF",
+        "BLUE BOTTLE"
+      ]
+    },
+    {
+      "name": "Peet's Coffee",
+      "slug": "peets-coffee",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PEETS COFFEE",
+        "PEET'S COFFEE",
+        "PEETS"
+      ]
+    },
+    {
+      "name": "Philz Coffee",
+      "slug": "philz-coffee",
+      "category": "coffee",
+      "city": "San Francisco",
+      "state": "CA",
+      "aliases": [
+        "PHILZ COFFEE",
+        "PHILZ"
+      ]
+    },
+    {
+      "name": "Tim Hortons",
+      "slug": "tim-hortons",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TIM HORTONS",
+        "TIM HORTON'S"
+      ]
+    },
+    {
+      "name": "Caribou Coffee",
+      "slug": "caribou-coffee",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CARIBOU COFFEE",
+        "CARIBOU"
+      ]
+    },
+    {
+      "name": "Dutch Bros",
+      "slug": "dutch-bros",
+      "category": "coffee",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DUTCH BROS",
+        "DUTCH BROS COFFEE"
+      ]
+    },
+    {
+      "name": "Stumptown Coffee",
+      "slug": "stumptown-coffee",
+      "category": "coffee",
+      "city": "Portland",
+      "state": "OR",
+      "aliases": [
+        "STUMPTOWN COFFEE",
+        "STUMPTOWN"
+      ]
+    },
+    {
+      "name": "Intelligentsia Coffee",
+      "slug": "intelligentsia-coffee",
+      "category": "coffee",
+      "city": "Chicago",
+      "state": "IL",
+      "aliases": [
+        "INTELLIGENTSIA COFFEE",
+        "INTELLIGENTSIA"
+      ]
+    },
+    {
+      "name": "La Colombe",
+      "slug": "la-colombe",
+      "category": "coffee",
+      "city": "Philadelphia",
+      "state": "PA",
+      "aliases": [
+        "LA COLOMBE",
+        "LA COLOMBE COFFEE"
+      ]
+    },
+    {
+      "name": "Gregorys Coffee",
+      "slug": "gregorys-coffee",
+      "category": "coffee",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "GREGORYS COFFEE",
+        "GREGORY'S COFFEE"
+      ]
+    },
+    {
+      "name": "Joe Coffee",
+      "slug": "joe-coffee",
+      "category": "coffee",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "JOE COFFEE",
+        "JOE COFFEE COMPANY"
+      ]
+    },
+    {
+      "name": "Birch Coffee",
+      "slug": "birch-coffee",
+      "category": "coffee",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "BIRCH COFFEE",
+        "BIRCH"
+      ]
+    },
+    {
+      "name": "Devocion",
+      "slug": "devocion",
+      "category": "coffee",
+      "city": "Brooklyn",
+      "state": "NY",
+      "aliases": [
+        "DEVOCION",
+        "DEVOCION COFFEE"
+      ]
+    },
+    {
+      "name": "Compass Coffee",
+      "slug": "compass-coffee",
+      "category": "coffee",
+      "city": "Washington",
+      "state": "DC",
+      "aliases": [
+        "COMPASS COFFEE",
+        "COMPASS COFFEE INC"
+      ]
+    },
+    {
+      "name": "Chipotle Mexican Grill",
+      "slug": "chipotle-mexican-grill",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHIPOTLE",
+        "CHIPOTLE MEXICAN GRILL",
+        "CHIPOTLE ONLINE"
+      ]
+    },
+    {
+      "name": "Panera Bread",
+      "slug": "panera-bread",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PANERA BREAD",
+        "PANERA"
+      ]
+    },
+    {
+      "name": "Sweetgreen",
+      "slug": "sweetgreen",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SWEETGREEN",
+        "SWEETGREEN INC"
+      ]
+    },
+    {
+      "name": "Shake Shack",
+      "slug": "shake-shack",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHAKE SHACK",
+        "SHAKE SHACK INC"
+      ]
+    },
+    {
+      "name": "Olive Garden",
+      "slug": "olive-garden",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OLIVE GARDEN",
+        "OLIVE GARDEN ITALIAN"
+      ]
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "slug": "the-cheesecake-factory",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHEESECAKE FACTORY",
+        "THE CHEESECAKE FACTORY"
+      ]
+    },
+    {
+      "name": "Applebee's",
+      "slug": "applebees",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "APPLEBEES",
+        "APPLEBEE'S"
+      ]
+    },
+    {
+      "name": "Chili's",
+      "slug": "chilis",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHILIS",
+        "CHILI'S",
+        "CHILIS GRILL BAR"
+      ]
+    },
+    {
+      "name": "Buffalo Wild Wings",
+      "slug": "buffalo-wild-wings",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BUFFALO WILD WINGS",
+        "BWW",
+        "B-DUBS"
+      ]
+    },
+    {
+      "name": "Red Lobster",
+      "slug": "red-lobster",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RED LOBSTER",
+        "RED LOBSTER RESTAURANT"
+      ]
+    },
+    {
+      "name": "Outback Steakhouse",
+      "slug": "outback-steakhouse",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OUTBACK STEAKHOUSE",
+        "OUTBACK"
+      ]
+    },
+    {
+      "name": "Texas Roadhouse",
+      "slug": "texas-roadhouse",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TEXAS ROADHOUSE",
+        "TX ROADHOUSE"
+      ]
+    },
+    {
+      "name": "Cava",
+      "slug": "cava",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CAVA",
+        "CAVA GRILL"
+      ]
+    },
+    {
+      "name": "Dig",
+      "slug": "dig",
+      "category": "restaurants",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "DIG",
+        "DIG INN"
+      ]
+    },
+    {
+      "name": "Joe's Pizza",
+      "slug": "joes-pizza",
+      "category": "restaurants",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "JOES PIZZA",
+        "JOE'S PIZZA"
+      ]
+    },
+    {
+      "name": "Xi'an Famous Foods",
+      "slug": "xian-famous-foods",
+      "category": "restaurants",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "XIAN FAMOUS FOODS",
+        "XI'AN FAMOUS FOODS"
+      ]
+    },
+    {
+      "name": "Katz's Delicatessen",
+      "slug": "katzs-delicatessen",
+      "category": "restaurants",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "KATZS DELICATESSEN",
+        "KATZ'S DELI",
+        "KATZS DELI"
+      ]
+    },
+    {
+      "name": "Los Tacos No. 1",
+      "slug": "los-tacos-no-1",
+      "category": "restaurants",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "LOS TACOS NO 1",
+        "LOS TACOS"
+      ]
+    },
+    {
+      "name": "Roberta's",
+      "slug": "robertas",
+      "category": "restaurants",
+      "city": "Brooklyn",
+      "state": "NY",
+      "aliases": [
+        "ROBERTAS",
+        "ROBERTA'S PIZZA"
+      ]
+    },
+    {
+      "name": "Din Tai Fung",
+      "slug": "din-tai-fung",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DIN TAI FUNG",
+        "DTF"
+      ]
+    },
+    {
+      "name": "P.F. Chang's",
+      "slug": "p-f-changs",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PF CHANGS",
+        "P.F. CHANG'S",
+        "PF CHANG'S"
+      ]
+    },
+    {
+      "name": "IHOP",
+      "slug": "ihop",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "IHOP",
+        "IHOP RESTAURANT"
+      ]
+    },
+    {
+      "name": "Denny's",
+      "slug": "dennys",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DENNYS",
+        "DENNY'S"
+      ]
+    },
+    {
+      "name": "Waffle House",
+      "slug": "waffle-house",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WAFFLE HOUSE",
+        "WAFFLE HOUSE INC"
+      ]
+    },
+    {
+      "name": "Cracker Barrel",
+      "slug": "cracker-barrel",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CRACKER BARREL",
+        "CRACKER BARREL OLD CTRY"
+      ]
+    },
+    {
+      "name": "Nando's",
+      "slug": "nandos",
+      "category": "restaurants",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NANDOS",
+        "NANDO'S PERI PERI"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "slug": "mcdonalds",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MCDONALDS",
+        "MCDONALD'S",
+        "MCD"
+      ]
+    },
+    {
+      "name": "Burger King",
+      "slug": "burger-king",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BURGER KING",
+        "BK"
+      ]
+    },
+    {
+      "name": "Wendy's",
+      "slug": "wendys",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WENDYS",
+        "WENDY'S"
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "slug": "taco-bell",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TACO BELL",
+        "TACOBELL"
+      ]
+    },
+    {
+      "name": "Chick-fil-A",
+      "slug": "chick-fil-a",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHICK-FIL-A",
+        "CHICKFILA",
+        "CHICK FIL A"
+      ]
+    },
+    {
+      "name": "Subway",
+      "slug": "subway",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SUBWAY",
+        "SUBWAY SANDWICHES"
+      ]
+    },
+    {
+      "name": "KFC",
+      "slug": "kfc",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KFC",
+        "KENTUCKY FRIED CHICKEN"
+      ]
+    },
+    {
+      "name": "Popeyes",
+      "slug": "popeyes",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "POPEYES",
+        "POPEYES LOUISIANA KITCHEN"
+      ]
+    },
+    {
+      "name": "Five Guys",
+      "slug": "five-guys",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FIVE GUYS",
+        "5 GUYS",
+        "FIVE GUYS BURGERS"
+      ]
+    },
+    {
+      "name": "In-N-Out Burger",
+      "slug": "in-n-out-burger",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "IN-N-OUT BURGER",
+        "IN N OUT BURGER",
+        "IN-N-OUT"
+      ]
+    },
+    {
+      "name": "Wingstop",
+      "slug": "wingstop",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WINGSTOP",
+        "WINGSTOP RESTAURANTS"
+      ]
+    },
+    {
+      "name": "Raising Cane's",
+      "slug": "raising-canes",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RAISING CANES",
+        "RAISING CANE'S"
+      ]
+    },
+    {
+      "name": "Sonic Drive-In",
+      "slug": "sonic-drive-in",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SONIC DRIVE IN",
+        "SONIC DRIVE-IN",
+        "SONIC"
+      ]
+    },
+    {
+      "name": "Arby's",
+      "slug": "arbys",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ARBYS",
+        "ARBY'S"
+      ]
+    },
+    {
+      "name": "Jack in the Box",
+      "slug": "jack-in-the-box",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JACK IN THE BOX",
+        "JACK IN THE BX"
+      ]
+    },
+    {
+      "name": "Domino's Pizza",
+      "slug": "dominos-pizza",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DOMINOS",
+        "DOMINO'S",
+        "DOMINOS PIZZA"
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "slug": "pizza-hut",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PIZZA HUT",
+        "PIZZAHUT"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "slug": "papa-johns",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PAPA JOHNS",
+        "PAPA JOHN'S"
+      ]
+    },
+    {
+      "name": "Little Caesars",
+      "slug": "little-caesars",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LITTLE CAESARS",
+        "LITTLE CAESARS PIZZA"
+      ]
+    },
+    {
+      "name": "Jersey Mike's",
+      "slug": "jersey-mikes",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JERSEY MIKES",
+        "JERSEY MIKE'S SUBS"
+      ]
+    },
+    {
+      "name": "Jimmy John's",
+      "slug": "jimmy-johns",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JIMMY JOHNS",
+        "JIMMY JOHN'S"
+      ]
+    },
+    {
+      "name": "Panda Express",
+      "slug": "panda-express",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PANDA EXPRESS",
+        "PANDA EXPRESS INC"
+      ]
+    },
+    {
+      "name": "Culver's",
+      "slug": "culvers",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CULVERS",
+        "CULVER'S"
+      ]
+    },
+    {
+      "name": "Whataburger",
+      "slug": "whataburger",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WHATABURGER",
+        "WHATABURGER RESTAURANTS"
+      ]
+    },
+    {
+      "name": "Dairy Queen",
+      "slug": "dairy-queen",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DAIRY QUEEN",
+        "DQ GRILL CHILL",
+        "DQ"
+      ]
+    },
+    {
+      "name": "Zaxby's",
+      "slug": "zaxbys",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZAXBYS",
+        "ZAXBY'S"
+      ]
+    },
+    {
+      "name": "Qdoba",
+      "slug": "qdoba",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "QDOBA",
+        "QDOBA MEXICAN EATS"
+      ]
+    },
+    {
+      "name": "Auntie Anne's",
+      "slug": "auntie-annes",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AUNTIE ANNES",
+        "AUNTIE ANNE'S"
+      ]
+    },
+    {
+      "name": "Krispy Kreme",
+      "slug": "krispy-kreme",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KRISPY KREME",
+        "KRISPY KREME DOUGHNUTS"
+      ]
+    },
+    {
+      "name": "Jamba",
+      "slug": "jamba",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JAMBA",
+        "JAMBA JUICE"
+      ]
+    },
+    {
+      "name": "Smoothie King",
+      "slug": "smoothie-king",
+      "category": "fast-food",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SMOOTHIE KING",
+        "SMOOTHIE KING INC"
+      ]
+    },
+    {
+      "name": "Whole Foods Market",
+      "slug": "whole-foods-market",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WHOLE FOODS",
+        "WHOLEFDS MKT",
+        "WHOLE FOODS MARKET",
+        "WHOLEFDS"
+      ]
+    },
+    {
+      "name": "Trader Joe's",
+      "slug": "trader-joes",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TRADER JOES",
+        "TRADER JOE'S",
+        "TRADER JOE'S QPS"
+      ]
+    },
+    {
+      "name": "Kroger",
+      "slug": "kroger",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KROGER",
+        "KROGER FUEL"
+      ]
+    },
+    {
+      "name": "Safeway",
+      "slug": "safeway",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SAFEWAY",
+        "SAFEWAY STORE"
+      ]
+    },
+    {
+      "name": "Publix",
+      "slug": "publix",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PUBLIX",
+        "PUBLIX SUPER MARKETS",
+        "PUBLIX SUPER MAR"
+      ]
+    },
+    {
+      "name": "Albertsons",
+      "slug": "albertsons",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALBERTSONS",
+        "ALBERTSONS MARKET"
+      ]
+    },
+    {
+      "name": "H-E-B",
+      "slug": "h-e-b",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HEB",
+        "H-E-B",
+        "H E B"
+      ]
+    },
+    {
+      "name": "Wegmans",
+      "slug": "wegmans",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WEGMANS",
+        "WEGMANS FOOD MARKETS"
+      ]
+    },
+    {
+      "name": "Aldi",
+      "slug": "aldi",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALDI",
+        "ALDI INC"
+      ]
+    },
+    {
+      "name": "Lidl",
+      "slug": "lidl",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LIDL",
+        "LIDL US"
+      ]
+    },
+    {
+      "name": "Sprouts Farmers Market",
+      "slug": "sprouts-farmers-market",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPROUTS FARMERS MARKET",
+        "SPROUTS FARMERS MKT",
+        "SPROUTS"
+      ]
+    },
+    {
+      "name": "Stop & Shop",
+      "slug": "stop-and-shop",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STOP SHOP",
+        "STOP & SHOP",
+        "STOP AND SHOP"
+      ]
+    },
+    {
+      "name": "Key Food",
+      "slug": "key-food",
+      "category": "groceries",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "KEY FOOD",
+        "KEY FOOD MARKETPLACE"
+      ]
+    },
+    {
+      "name": "Fairway Market",
+      "slug": "fairway-market",
+      "category": "groceries",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "FAIRWAY MARKET",
+        "FAIRWAY"
+      ]
+    },
+    {
+      "name": "Food Bazaar",
+      "slug": "food-bazaar",
+      "category": "groceries",
+      "city": "Brooklyn",
+      "state": "NY",
+      "aliases": [
+        "FOOD BAZAAR",
+        "FOOD BAZAAR SUPERMARKET"
+      ]
+    },
+    {
+      "name": "ShopRite",
+      "slug": "shoprite",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHOPRITE",
+        "SHOP RITE"
+      ]
+    },
+    {
+      "name": "Giant Food",
+      "slug": "giant-food",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GIANT",
+        "GIANT FOOD"
+      ]
+    },
+    {
+      "name": "Meijer",
+      "slug": "meijer",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MEIJER",
+        "MEIJER STORE"
+      ]
+    },
+    {
+      "name": "WinCo Foods",
+      "slug": "winco-foods",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WINCO FOODS",
+        "WINCO"
+      ]
+    },
+    {
+      "name": "Costco",
+      "slug": "costco",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COSTCO",
+        "COSTCO WHSE",
+        "COSTCO WHOLESALE"
+      ]
+    },
+    {
+      "name": "Sam's Club",
+      "slug": "sams-club",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SAMS CLUB",
+        "SAM'S CLUB",
+        "SAMSCLUB"
+      ]
+    },
+    {
+      "name": "BJ's Wholesale Club",
+      "slug": "bjs-wholesale-club",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BJS WHOLESALE",
+        "BJ'S WHOLESALE CLUB",
+        "BJS"
+      ]
+    },
+    {
+      "name": "Ralphs",
+      "slug": "ralphs",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RALPHS",
+        "RALPHS GROCERY"
+      ]
+    },
+    {
+      "name": "Vons",
+      "slug": "vons",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VONS",
+        "VONS STORE"
+      ]
+    },
+    {
+      "name": "Harris Teeter",
+      "slug": "harris-teeter",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HARRIS TEETER",
+        "HARRIS TEETER SUPERMARKET"
+      ]
+    },
+    {
+      "name": "Fresh Direct",
+      "slug": "fresh-direct",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FRESHDIRECT",
+        "FRESH DIRECT"
+      ]
+    },
+    {
+      "name": "Instacart",
+      "slug": "instacart",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "INSTACART",
+        "INSTACART SUBSCRIPTION"
+      ]
+    },
+    {
+      "name": "Gopuff",
+      "slug": "gopuff",
+      "category": "groceries",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GOPUFF",
+        "GO PUFF"
+      ]
+    },
+    {
+      "name": "Uber",
+      "slug": "uber",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "UBER",
+        "UBER TRIP",
+        "UBER ONE",
+        "UBER PENDING"
+      ]
+    },
+    {
+      "name": "Lyft",
+      "slug": "lyft",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LYFT",
+        "LYFT RIDE",
+        "LYFT PINK"
+      ]
+    },
+    {
+      "name": "Via",
+      "slug": "via",
+      "category": "rideshare",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "VIA",
+        "VIA TRANSPORTATION"
+      ]
+    },
+    {
+      "name": "Curb",
+      "slug": "curb",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CURB",
+        "CURB MOBILITY"
+      ]
+    },
+    {
+      "name": "Revel",
+      "slug": "revel",
+      "category": "rideshare",
+      "city": "Brooklyn",
+      "state": "NY",
+      "aliases": [
+        "REVEL",
+        "REVEL TRANSIT"
+      ]
+    },
+    {
+      "name": "Citi Bike",
+      "slug": "citi-bike",
+      "category": "rideshare",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "CITI BIKE",
+        "CITIBIKE",
+        "LYFT CITI BIKE"
+      ]
+    },
+    {
+      "name": "Bird",
+      "slug": "bird",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BIRD",
+        "BIRD RIDES"
+      ]
+    },
+    {
+      "name": "Lime",
+      "slug": "lime",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LIME",
+        "LIME RIDE",
+        "NEUTRON HOLDINGS"
+      ]
+    },
+    {
+      "name": "MTA",
+      "slug": "mta",
+      "category": "rideshare",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "MTA",
+        "MTA NYCT PAYGO",
+        "MTA NYCT",
+        "MTA METROCARD"
+      ]
+    },
+    {
+      "name": "NJ Transit",
+      "slug": "nj-transit",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NJ TRANSIT",
+        "NJT"
+      ]
+    },
+    {
+      "name": "Amtrak",
+      "slug": "amtrak",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMTRAK",
+        "AMTRAK TICKETS"
+      ]
+    },
+    {
+      "name": "Zipcar",
+      "slug": "zipcar",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZIPCAR",
+        "ZIPCAR INC"
+      ]
+    },
+    {
+      "name": "Turo",
+      "slug": "turo",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TURO",
+        "TURO INC"
+      ]
+    },
+    {
+      "name": "Hertz",
+      "slug": "hertz",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HERTZ",
+        "HERTZ RENT-A-CAR",
+        "HERTZ RENTAL"
+      ]
+    },
+    {
+      "name": "Enterprise Rent-A-Car",
+      "slug": "enterprise-rent-a-car",
+      "category": "rideshare",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ENTERPRISE RENT-A-CAR",
+        "ENTERPRISE RENTACAR",
+        "ENTERPRISE"
+      ]
+    },
+    {
+      "name": "DoorDash",
+      "slug": "doordash",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DOORDASH",
+        "DOORDASH DASHPASS",
+        "DD DOORDASH"
+      ]
+    },
+    {
+      "name": "Uber Eats",
+      "slug": "uber-eats",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "UBER EATS",
+        "UBEREATS"
+      ]
+    },
+    {
+      "name": "Grubhub",
+      "slug": "grubhub",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GRUBHUB",
+        "GRUBHUB SEAMLESS",
+        "GRUBHUBSEAMLESS"
+      ]
+    },
+    {
+      "name": "Seamless",
+      "slug": "seamless",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SEAMLESS",
+        "SEAMLESS ORDER"
+      ]
+    },
+    {
+      "name": "Postmates",
+      "slug": "postmates",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "POSTMATES",
+        "POSTMATES INC"
+      ]
+    },
+    {
+      "name": "Caviar",
+      "slug": "caviar",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CAVIAR",
+        "TRYCAVIAR"
+      ]
+    },
+    {
+      "name": "HelloFresh",
+      "slug": "hellofresh",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HELLOFRESH",
+        "HELLO FRESH"
+      ]
+    },
+    {
+      "name": "Blue Apron",
+      "slug": "blue-apron",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BLUE APRON",
+        "BLUEAPRON"
+      ]
+    },
+    {
+      "name": "Factor",
+      "slug": "factor",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FACTOR",
+        "FACTOR 75",
+        "FACTOR MEALS"
+      ]
+    },
+    {
+      "name": "Daily Harvest",
+      "slug": "daily-harvest",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DAILY HARVEST",
+        "DAILYHARVEST"
+      ]
+    },
+    {
+      "name": "Misfits Market",
+      "slug": "misfits-market",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MISFITS MARKET",
+        "MISFITS MKT"
+      ]
+    },
+    {
+      "name": "Shipt",
+      "slug": "shipt",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHIPT",
+        "SHIPT MEMBERSHIP"
+      ]
+    },
+    {
+      "name": "Drizly",
+      "slug": "drizly",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DRIZLY",
+        "DRIZLY INC"
+      ]
+    },
+    {
+      "name": "Slice",
+      "slug": "slice",
+      "category": "food-delivery",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SLICE",
+        "SLICE PIZZA"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "slug": "netflix",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NETFLIX",
+        "NETFLIX INC"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "slug": "spotify",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPOTIFY",
+        "SPOTIFY USA",
+        "SPOTIFY PREMIUM"
+      ]
+    },
+    {
+      "name": "Hulu",
+      "slug": "hulu",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HULU",
+        "HULU LLC"
+      ]
+    },
+    {
+      "name": "Disney+",
+      "slug": "disney-plus",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DISNEY PLUS",
+        "DISNEYPLUS",
+        "DISNEY+"
+      ]
+    },
+    {
+      "name": "Max",
+      "slug": "max",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HBO MAX",
+        "MAX",
+        "HBOMAX"
+      ]
+    },
+    {
+      "name": "Apple TV+",
+      "slug": "apple-tv-plus",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "APPLE TV",
+        "APPLE TV PLUS"
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "slug": "amazon-prime-video",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PRIME VIDEO",
+        "AMAZON PRIME VIDEO",
+        "AMAZON VIDEO"
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "slug": "youtube-premium",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "YOUTUBE PREMIUM",
+        "GOOGLE YOUTUBEPREMIUM",
+        "YOUTUBEPREMIUM"
+      ]
+    },
+    {
+      "name": "YouTube TV",
+      "slug": "youtube-tv",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "YOUTUBE TV",
+        "GOOGLE YOUTUBE TV"
+      ]
+    },
+    {
+      "name": "Paramount+",
+      "slug": "paramount-plus",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PARAMOUNT PLUS",
+        "PARAMOUNT+",
+        "PARAMOUNTPLUS"
+      ]
+    },
+    {
+      "name": "Peacock",
+      "slug": "peacock",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PEACOCK",
+        "PEACOCK TV",
+        "PEACOCKTV"
+      ]
+    },
+    {
+      "name": "Apple Music",
+      "slug": "apple-music",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "APPLE MUSIC",
+        "APPLE MUSIC SUBSCRIPTION"
+      ]
+    },
+    {
+      "name": "Audible",
+      "slug": "audible",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AUDIBLE",
+        "AUDIBLE INC"
+      ]
+    },
+    {
+      "name": "SiriusXM",
+      "slug": "siriusxm",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SIRIUSXM",
+        "SIRIUS XM"
+      ]
+    },
+    {
+      "name": "Pandora",
+      "slug": "pandora",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PANDORA",
+        "PANDORA MEDIA"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "slug": "twitch",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TWITCH",
+        "TWITCH INTERACTIVE"
+      ]
+    },
+    {
+      "name": "Crunchyroll",
+      "slug": "crunchyroll",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CRUNCHYROLL",
+        "CRUNCHYROLL LLC"
+      ]
+    },
+    {
+      "name": "ESPN+",
+      "slug": "espn-plus",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ESPN PLUS",
+        "ESPN+",
+        "ESPNPLUS"
+      ]
+    },
+    {
+      "name": "Kindle Unlimited",
+      "slug": "kindle-unlimited",
+      "category": "streaming",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KINDLE UNLTD",
+        "KINDLE UNLIMITED",
+        "AMAZON KINDLE"
+      ]
+    },
+    {
+      "name": "Apple",
+      "slug": "apple",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "APPLE",
+        "APPLE BILL",
+        "ITUNES",
+        "APPLE SERVICES"
+      ]
+    },
+    {
+      "name": "Google",
+      "slug": "google",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GOOGLE",
+        "GOOGLE STORAGE",
+        "GOOGLE ONE",
+        "GOOGLE PLAY"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "slug": "microsoft",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MICROSOFT",
+        "MSFT",
+        "MICROSOFT 365",
+        "MICROSOFT STORE"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "slug": "adobe",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ADOBE",
+        "ADOBE INC",
+        "ADOBE CREATIVE CLOUD"
+      ]
+    },
+    {
+      "name": "Dropbox",
+      "slug": "dropbox",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DROPBOX",
+        "DROPBOX INC"
+      ]
+    },
+    {
+      "name": "Amazon Web Services",
+      "slug": "amazon-web-services",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMAZON WEB SERVICES",
+        "AWS",
+        "AWS EMEA"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "slug": "github",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GITHUB",
+        "GITHUB INC"
+      ]
+    },
+    {
+      "name": "Slack",
+      "slug": "slack",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SLACK",
+        "SLACK TECHNOLOGIES"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "slug": "zoom",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZOOM",
+        "ZOOM US",
+        "ZOOM VIDEO"
+      ]
+    },
+    {
+      "name": "Notion",
+      "slug": "notion",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NOTION",
+        "NOTION LABS"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OPENAI",
+        "CHATGPT SUBSCRIPTION",
+        "OPENAI CHATGPT"
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ANTHROPIC",
+        "CLAUDE AI SUBSCRIPTION",
+        "ANTHROPIC CLAUDE"
+      ]
+    },
+    {
+      "name": "1Password",
+      "slug": "1password",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "1PASSWORD",
+        "AGILEBITS"
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "slug": "squarespace",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SQUARESPACE",
+        "SQUARESPACE INC"
+      ]
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CANVA",
+        "CANVA PTY"
+      ]
+    },
+    {
+      "name": "Figma",
+      "slug": "figma",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FIGMA",
+        "FIGMA INC"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "slug": "vercel",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VERCEL",
+        "VERCEL INC"
+      ]
+    },
+    {
+      "name": "DigitalOcean",
+      "slug": "digitalocean",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DIGITALOCEAN",
+        "DIGITAL OCEAN"
+      ]
+    },
+    {
+      "name": "Heroku",
+      "slug": "heroku",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HEROKU",
+        "SALESFORCE HEROKU"
+      ]
+    },
+    {
+      "name": "Grammarly",
+      "slug": "grammarly",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GRAMMARLY",
+        "GRAMMARLY INC"
+      ]
+    },
+    {
+      "name": "LinkedIn",
+      "slug": "linkedin",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LINKEDIN",
+        "LINKEDIN PREMIUM"
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "slug": "duolingo",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DUOLINGO",
+        "DUOLINGO INC"
+      ]
+    },
+    {
+      "name": "Headspace",
+      "slug": "headspace",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HEADSPACE",
+        "HEADSPACE INC"
+      ]
+    },
+    {
+      "name": "Calm",
+      "slug": "calm",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CALM",
+        "CALM SUBSCRIPTION"
+      ]
+    },
+    {
+      "name": "Patreon",
+      "slug": "patreon",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PATREON",
+        "PATREON MEMBERSHIP"
+      ]
+    },
+    {
+      "name": "Substack",
+      "slug": "substack",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SUBSTACK",
+        "SUBSTACK INC"
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "slug": "the-new-york-times",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NYTIMES",
+        "NEW YORK TIMES",
+        "NYT DIGITAL"
+      ]
+    },
+    {
+      "name": "The Wall Street Journal",
+      "slug": "the-wall-street-journal",
+      "category": "software-and-cloud",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WSJ",
+        "WALL STREET JOURNAL",
+        "DOW JONES WSJ"
+      ]
+    },
+    {
+      "name": "Target",
+      "slug": "target",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TARGET",
+        "TARGET STORE",
+        "TARGET ONLINE"
+      ]
+    },
+    {
+      "name": "Walmart",
+      "slug": "walmart",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WALMART",
+        "WAL-MART",
+        "WALMART SUPERCENTER",
+        "WM SUPERCENTER"
+      ]
+    },
+    {
+      "name": "Best Buy",
+      "slug": "best-buy",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BEST BUY",
+        "BESTBUY"
+      ]
+    },
+    {
+      "name": "Apple Store",
+      "slug": "apple-store",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "APPLE STORE",
+        "APPLE RETAIL"
+      ]
+    },
+    {
+      "name": "IKEA",
+      "slug": "ikea",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "IKEA",
+        "IKEA BROOKLYN"
+      ]
+    },
+    {
+      "name": "Bed Bath & Beyond",
+      "slug": "bed-bath-and-beyond",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BED BATH BEYOND",
+        "BED BATH & BEYOND"
+      ]
+    },
+    {
+      "name": "Dollar Tree",
+      "slug": "dollar-tree",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DOLLAR TREE",
+        "DOLLAR-TREE"
+      ]
+    },
+    {
+      "name": "Dollar General",
+      "slug": "dollar-general",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DOLLAR GENERAL",
+        "DOLLAR-GENERAL",
+        "DG"
+      ]
+    },
+    {
+      "name": "Five Below",
+      "slug": "five-below",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FIVE BELOW",
+        "5 BELOW"
+      ]
+    },
+    {
+      "name": "Barnes & Noble",
+      "slug": "barnes-and-noble",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BARNES NOBLE",
+        "BARNES & NOBLE",
+        "BARNESANDNOBLE"
+      ]
+    },
+    {
+      "name": "Staples",
+      "slug": "staples",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STAPLES",
+        "STAPLES INC"
+      ]
+    },
+    {
+      "name": "Office Depot",
+      "slug": "office-depot",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OFFICE DEPOT",
+        "OFFICEMAX"
+      ]
+    },
+    {
+      "name": "GameStop",
+      "slug": "gamestop",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GAMESTOP",
+        "GAME STOP"
+      ]
+    },
+    {
+      "name": "Michaels",
+      "slug": "michaels",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MICHAELS",
+        "MICHAELS STORES"
+      ]
+    },
+    {
+      "name": "Hobby Lobby",
+      "slug": "hobby-lobby",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HOBBY LOBBY",
+        "HOBBY-LOBBY"
+      ]
+    },
+    {
+      "name": "PetSmart",
+      "slug": "petsmart",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PETSMART",
+        "PETSMART INC"
+      ]
+    },
+    {
+      "name": "Petco",
+      "slug": "petco",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PETCO",
+        "PETCO ANIMAL SUPPLIES"
+      ]
+    },
+    {
+      "name": "Chewy",
+      "slug": "chewy",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHEWY",
+        "CHEWY INC"
+      ]
+    },
+    {
+      "name": "Sephora",
+      "slug": "sephora",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SEPHORA",
+        "SEPHORA USA"
+      ]
+    },
+    {
+      "name": "Ulta Beauty",
+      "slug": "ulta-beauty",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ULTA",
+        "ULTA BEAUTY"
+      ]
+    },
+    {
+      "name": "Bath & Body Works",
+      "slug": "bath-and-body-works",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BATH BODY WORKS",
+        "BATH & BODY WORKS"
+      ]
+    },
+    {
+      "name": "Williams-Sonoma",
+      "slug": "williams-sonoma",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WILLIAMS-SONOMA",
+        "WILLIAMS SONOMA"
+      ]
+    },
+    {
+      "name": "Crate & Barrel",
+      "slug": "crate-and-barrel",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CRATE BARREL",
+        "CRATE & BARREL",
+        "CRATE AND BARREL"
+      ]
+    },
+    {
+      "name": "West Elm",
+      "slug": "west-elm",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WEST ELM",
+        "WESTELM"
+      ]
+    },
+    {
+      "name": "Wayfair",
+      "slug": "wayfair",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WAYFAIR",
+        "WAYFAIR INC"
+      ]
+    },
+    {
+      "name": "Container Store",
+      "slug": "container-store",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CONTAINER STORE",
+        "THE CONTAINER STORE"
+      ]
+    },
+    {
+      "name": "REI",
+      "slug": "rei",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "REI",
+        "REI CO-OP",
+        "RECREATIONAL EQUIPMENT"
+      ]
+    },
+    {
+      "name": "Dick's Sporting Goods",
+      "slug": "dicks-sporting-goods",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DICKS SPORTING GOODS",
+        "DICK'S SPORTING GOODS",
+        "DICKS SPORTING"
+      ]
+    },
+    {
+      "name": "Party City",
+      "slug": "party-city",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PARTY CITY",
+        "PARTYCITY"
+      ]
+    },
+    {
+      "name": "7-Eleven",
+      "slug": "7-eleven",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "7-ELEVEN",
+        "7 ELEVEN",
+        "7ELEVEN"
+      ]
+    },
+    {
+      "name": "Wawa",
+      "slug": "wawa",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WAWA",
+        "WAWA INC"
+      ]
+    },
+    {
+      "name": "Sheetz",
+      "slug": "sheetz",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHEETZ",
+        "SHEETZ INC"
+      ]
+    },
+    {
+      "name": "QuikTrip",
+      "slug": "quiktrip",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "QUIKTRIP",
+        "QT"
+      ]
+    },
+    {
+      "name": "Circle K",
+      "slug": "circle-k",
+      "category": "retail",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CIRCLE K",
+        "CIRCLEK"
+      ]
+    },
+    {
+      "name": "Duane Reade",
+      "slug": "duane-reade",
+      "category": "retail",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "DUANE READE",
+        "DUANE READE RETAIL"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "slug": "amazon",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMAZON",
+        "AMAZON MARKETPLACE",
+        "AMAZON PRIME",
+        "AMAZON RETAIL",
+        "AMAZON DIGITAL",
+        "AMZN MKTP"
+      ]
+    },
+    {
+      "name": "eBay",
+      "slug": "ebay",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EBAY",
+        "EBAY INC",
+        "EBAY COMMERCE"
+      ]
+    },
+    {
+      "name": "Etsy",
+      "slug": "etsy",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ETSY",
+        "ETSY INC"
+      ]
+    },
+    {
+      "name": "Shein",
+      "slug": "shein",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHEIN",
+        "SHEIN US"
+      ]
+    },
+    {
+      "name": "Temu",
+      "slug": "temu",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TEMU",
+        "TEMU ONLINE"
+      ]
+    },
+    {
+      "name": "AliExpress",
+      "slug": "aliexpress",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALIEXPRESS",
+        "ALI EXPRESS"
+      ]
+    },
+    {
+      "name": "Poshmark",
+      "slug": "poshmark",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "POSHMARK",
+        "POSHMARK INC"
+      ]
+    },
+    {
+      "name": "StockX",
+      "slug": "stockx",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STOCKX",
+        "STOCKX LLC"
+      ]
+    },
+    {
+      "name": "Mercari",
+      "slug": "mercari",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MERCARI",
+        "MERCARI INC"
+      ]
+    },
+    {
+      "name": "Shopify",
+      "slug": "shopify",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHOPIFY",
+        "SHOPIFY PAYMENTS",
+        "SP SHOPIFY"
+      ]
+    },
+    {
+      "name": "Zappos",
+      "slug": "zappos",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZAPPOS",
+        "ZAPPOS ONLINE"
+      ]
+    },
+    {
+      "name": "Chegg",
+      "slug": "chegg",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHEGG",
+        "CHEGG ORDER"
+      ]
+    },
+    {
+      "name": "Ticketmaster",
+      "slug": "ticketmaster",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TICKETMASTER",
+        "TM TICKETMASTER"
+      ]
+    },
+    {
+      "name": "StubHub",
+      "slug": "stubhub",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STUBHUB",
+        "STUBHUB INC"
+      ]
+    },
+    {
+      "name": "Eventbrite",
+      "slug": "eventbrite",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EVENTBRITE",
+        "EB EVENTBRITE"
+      ]
+    },
+    {
+      "name": "Venmo",
+      "slug": "venmo",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VENMO",
+        "VENMO PAYMENT"
+      ]
+    },
+    {
+      "name": "Cash App",
+      "slug": "cash-app",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CASH APP",
+        "CASHAPP",
+        "SQUARE CASH"
+      ]
+    },
+    {
+      "name": "Zelle",
+      "slug": "zelle",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZELLE",
+        "ZELLE PAYMENT"
+      ]
+    },
+    {
+      "name": "PayPal",
+      "slug": "paypal",
+      "category": "online-marketplace",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PAYPAL",
+        "PAYPAL INST XFER",
+        "PAYPAL TRANSFER"
+      ]
+    },
+    {
+      "name": "CVS Pharmacy",
+      "slug": "cvs-pharmacy",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CVS",
+        "CVS PHARMACY",
+        "CVS/PHARMACY",
+        "CVS STORE"
+      ]
+    },
+    {
+      "name": "Walgreens",
+      "slug": "walgreens",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WALGREENS",
+        "WALGREENS STORE",
+        "WALGREEN"
+      ]
+    },
+    {
+      "name": "Rite Aid",
+      "slug": "rite-aid",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RITE AID",
+        "RITEAID"
+      ]
+    },
+    {
+      "name": "GoodRx",
+      "slug": "goodrx",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GOODRX",
+        "GOODRX GOLD"
+      ]
+    },
+    {
+      "name": "Capsule Pharmacy",
+      "slug": "capsule-pharmacy",
+      "category": "pharmacy",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "CAPSULE",
+        "CAPSULE PHARMACY"
+      ]
+    },
+    {
+      "name": "Hims & Hers",
+      "slug": "hims-and-hers",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HIMS",
+        "HERS",
+        "HIMS HERS HEALTH"
+      ]
+    },
+    {
+      "name": "One Medical",
+      "slug": "one-medical",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ONE MEDICAL",
+        "1LIFE HEALTHCARE",
+        "ONEMEDICAL"
+      ]
+    },
+    {
+      "name": "Quest Diagnostics",
+      "slug": "quest-diagnostics",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "QUEST DIAGNOSTICS",
+        "QUEST DIAG"
+      ]
+    },
+    {
+      "name": "LabCorp",
+      "slug": "labcorp",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LABCORP",
+        "LABORATORY CORP"
+      ]
+    },
+    {
+      "name": "CityMD",
+      "slug": "citymd",
+      "category": "pharmacy",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "CITYMD",
+        "CITYMD URGENT CARE"
+      ]
+    },
+    {
+      "name": "Zocdoc",
+      "slug": "zocdoc",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZOCDOC",
+        "ZOCDOC INC"
+      ]
+    },
+    {
+      "name": "Warby Parker",
+      "slug": "warby-parker",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WARBY PARKER",
+        "WARBYPARKER"
+      ]
+    },
+    {
+      "name": "1-800 Contacts",
+      "slug": "1-800-contacts",
+      "category": "pharmacy",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "1-800 CONTACTS",
+        "1 800 CONTACTS"
+      ]
+    },
+    {
+      "name": "Shell",
+      "slug": "shell",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHELL",
+        "SHELL OIL",
+        "SHELL SERVICE STATION"
+      ]
+    },
+    {
+      "name": "ExxonMobil",
+      "slug": "exxonmobil",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EXXONMOBIL",
+        "EXXON",
+        "MOBIL"
+      ]
+    },
+    {
+      "name": "Chevron",
+      "slug": "chevron",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHEVRON",
+        "CHEVRON STATION"
+      ]
+    },
+    {
+      "name": "BP",
+      "slug": "bp",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BP",
+        "BP PRODUCTS",
+        "BP OIL"
+      ]
+    },
+    {
+      "name": "Sunoco",
+      "slug": "sunoco",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SUNOCO",
+        "SUNOCO GAS"
+      ]
+    },
+    {
+      "name": "Speedway",
+      "slug": "speedway",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPEEDWAY",
+        "SPEEDWAY LLC"
+      ]
+    },
+    {
+      "name": "Marathon",
+      "slug": "marathon",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MARATHON",
+        "MARATHON PETRO"
+      ]
+    },
+    {
+      "name": "Citgo",
+      "slug": "citgo",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CITGO",
+        "CITGO GAS"
+      ]
+    },
+    {
+      "name": "Valero",
+      "slug": "valero",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VALERO",
+        "VALERO GAS"
+      ]
+    },
+    {
+      "name": "Costco Gas",
+      "slug": "costco-gas",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COSTCO GAS",
+        "COSTCO GASOLINE"
+      ]
+    },
+    {
+      "name": "Tesla Supercharger",
+      "slug": "tesla-supercharger",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TESLA SUPERCHARGER",
+        "TESLA INC SUPERCHARGER",
+        "TESLA"
+      ]
+    },
+    {
+      "name": "ChargePoint",
+      "slug": "chargepoint",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CHARGEPOINT",
+        "CHARGEPOINT INC"
+      ]
+    },
+    {
+      "name": "EVgo",
+      "slug": "evgo",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EVGO",
+        "EVGO SERVICES"
+      ]
+    },
+    {
+      "name": "Electrify America",
+      "slug": "electrify-america",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ELECTRIFY AMERICA",
+        "ELECTRIFY AMER"
+      ]
+    },
+    {
+      "name": "AutoZone",
+      "slug": "autozone",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AUTOZONE",
+        "AUTO ZONE"
+      ]
+    },
+    {
+      "name": "O'Reilly Auto Parts",
+      "slug": "oreilly-auto-parts",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OREILLY AUTO PARTS",
+        "O'REILLY AUTO",
+        "OREILLY AUTO"
+      ]
+    },
+    {
+      "name": "Advance Auto Parts",
+      "slug": "advance-auto-parts",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ADVANCE AUTO PARTS",
+        "ADVANCE AUTO"
+      ]
+    },
+    {
+      "name": "Jiffy Lube",
+      "slug": "jiffy-lube",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JIFFY LUBE",
+        "JIFFYLUBE"
+      ]
+    },
+    {
+      "name": "Pep Boys",
+      "slug": "pep-boys",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PEP BOYS",
+        "PEPBOYS"
+      ]
+    },
+    {
+      "name": "E-ZPass",
+      "slug": "e-zpass",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "E-ZPASS",
+        "EZPASS",
+        "EZ PASS",
+        "E-ZPASS REBILL"
+      ]
+    },
+    {
+      "name": "SpotHero",
+      "slug": "spothero",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPOTHERO",
+        "SPOT HERO"
+      ]
+    },
+    {
+      "name": "ParkMobile",
+      "slug": "parkmobile",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PARKMOBILE",
+        "PARK MOBILE"
+      ]
+    },
+    {
+      "name": "Geico",
+      "slug": "geico",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GEICO",
+        "GEICO AUTO"
+      ]
+    },
+    {
+      "name": "Progressive",
+      "slug": "progressive",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PROGRESSIVE",
+        "PROGRESSIVE INSURANCE"
+      ]
+    },
+    {
+      "name": "State Farm",
+      "slug": "state-farm",
+      "category": "gas-and-auto",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STATE FARM",
+        "STATE FARM INSURANCE"
+      ]
+    },
+    {
+      "name": "Delta Air Lines",
+      "slug": "delta-air-lines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DELTA AIR LINES",
+        "DELTA",
+        "DELTA AIR"
+      ]
+    },
+    {
+      "name": "United Airlines",
+      "slug": "united-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "UNITED AIRLINES",
+        "UNITED",
+        "UNITED AIR"
+      ]
+    },
+    {
+      "name": "American Airlines",
+      "slug": "american-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMERICAN AIRLINES",
+        "AMERICAN AIR",
+        "AA"
+      ]
+    },
+    {
+      "name": "Southwest Airlines",
+      "slug": "southwest-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SOUTHWEST AIRLINES",
+        "SOUTHWEST",
+        "SOUTHWES"
+      ]
+    },
+    {
+      "name": "JetBlue",
+      "slug": "jetblue",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "JETBLUE",
+        "JETBLUE AIRWAYS"
+      ]
+    },
+    {
+      "name": "Alaska Airlines",
+      "slug": "alaska-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALASKA AIRLINES",
+        "ALASKA AIR"
+      ]
+    },
+    {
+      "name": "Spirit Airlines",
+      "slug": "spirit-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPIRIT AIRLINES",
+        "SPIRIT AIRL",
+        "SPIRIT"
+      ]
+    },
+    {
+      "name": "Frontier Airlines",
+      "slug": "frontier-airlines",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FRONTIER AIRLINES",
+        "FRONTIER"
+      ]
+    },
+    {
+      "name": "Expedia",
+      "slug": "expedia",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EXPEDIA",
+        "EXPEDIA TRAVEL"
+      ]
+    },
+    {
+      "name": "Booking.com",
+      "slug": "booking-com",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BOOKING",
+        "BOOKING HOTEL"
+      ]
+    },
+    {
+      "name": "Priceline",
+      "slug": "priceline",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PRICELINE",
+        "PRICELINE TRAVEL"
+      ]
+    },
+    {
+      "name": "Kayak",
+      "slug": "kayak",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KAYAK",
+        "KAYAK SOFTWARE"
+      ]
+    },
+    {
+      "name": "Hopper",
+      "slug": "hopper",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HOPPER",
+        "HOPPER INC"
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "slug": "airbnb",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AIRBNB",
+        "AIRBNB INC"
+      ]
+    },
+    {
+      "name": "Vrbo",
+      "slug": "vrbo",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VRBO",
+        "HOMEAWAY"
+      ]
+    },
+    {
+      "name": "TSA PreCheck",
+      "slug": "tsa-precheck",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TSA PRECHECK",
+        "IDEMIA TSA PRECHECK"
+      ]
+    },
+    {
+      "name": "Clear",
+      "slug": "clear",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CLEAR",
+        "CLEAR SECURE",
+        "CLEARME"
+      ]
+    },
+    {
+      "name": "Greyhound",
+      "slug": "greyhound",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GREYHOUND",
+        "GREYHOUND LINES"
+      ]
+    },
+    {
+      "name": "Megabus",
+      "slug": "megabus",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MEGABUS",
+        "MEGABUS US"
+      ]
+    },
+    {
+      "name": "Royal Caribbean",
+      "slug": "royal-caribbean",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ROYAL CARIBBEAN",
+        "ROYAL CARIBBEAN CRUISES"
+      ]
+    },
+    {
+      "name": "Carnival Cruise Line",
+      "slug": "carnival-cruise-line",
+      "category": "travel-and-airlines",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CARNIVAL",
+        "CARNIVAL CRUISE"
+      ]
+    },
+    {
+      "name": "Marriott",
+      "slug": "marriott",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MARRIOTT",
+        "MARRIOTT HOTELS",
+        "MARRIOTT INTL"
+      ]
+    },
+    {
+      "name": "Hilton",
+      "slug": "hilton",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HILTON",
+        "HILTON HOTELS",
+        "HILTON GARDEN INN"
+      ]
+    },
+    {
+      "name": "Hyatt",
+      "slug": "hyatt",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HYATT",
+        "HYATT HOTELS",
+        "HYATT PLACE"
+      ]
+    },
+    {
+      "name": "Holiday Inn",
+      "slug": "holiday-inn",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HOLIDAY INN",
+        "HOLIDAY INN EXPRESS",
+        "IHG HOLIDAY INN"
+      ]
+    },
+    {
+      "name": "Motel 6",
+      "slug": "motel-6",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MOTEL 6",
+        "MOTEL SIX"
+      ]
+    },
+    {
+      "name": "Best Western",
+      "slug": "best-western",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BEST WESTERN",
+        "BEST WESTERN PLUS"
+      ]
+    },
+    {
+      "name": "Sheraton",
+      "slug": "sheraton",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHERATON",
+        "SHERATON HOTEL"
+      ]
+    },
+    {
+      "name": "Westin",
+      "slug": "westin",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WESTIN",
+        "THE WESTIN"
+      ]
+    },
+    {
+      "name": "Four Seasons",
+      "slug": "four-seasons",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FOUR SEASONS",
+        "FOUR SEASONS HOTEL"
+      ]
+    },
+    {
+      "name": "Courtyard by Marriott",
+      "slug": "courtyard-by-marriott",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COURTYARD BY MARRIOTT",
+        "COURTYARD MARRIOTT",
+        "COURTYARD"
+      ]
+    },
+    {
+      "name": "Hampton Inn",
+      "slug": "hampton-inn",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HAMPTON INN",
+        "HAMPTON INN SUITES"
+      ]
+    },
+    {
+      "name": "La Quinta",
+      "slug": "la-quinta",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LA QUINTA",
+        "LA QUINTA INN"
+      ]
+    },
+    {
+      "name": "Wyndham",
+      "slug": "wyndham",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WYNDHAM",
+        "WYNDHAM HOTELS"
+      ]
+    },
+    {
+      "name": "The Ritz-Carlton",
+      "slug": "the-ritz-carlton",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RITZ-CARLTON",
+        "RITZ CARLTON",
+        "THE RITZ-CARLTON"
+      ]
+    },
+    {
+      "name": "Omni Hotels",
+      "slug": "omni-hotels",
+      "category": "hotels",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OMNI HOTELS",
+        "OMNI HOTEL"
+      ]
+    },
+    {
+      "name": "Planet Fitness",
+      "slug": "planet-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PLANET FITNESS",
+        "PLANET FIT",
+        "PLA FIT"
+      ]
+    },
+    {
+      "name": "Equinox",
+      "slug": "equinox",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EQUINOX",
+        "EQUINOX FITNESS"
+      ]
+    },
+    {
+      "name": "LA Fitness",
+      "slug": "la-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LA FITNESS",
+        "LA FIT"
+      ]
+    },
+    {
+      "name": "24 Hour Fitness",
+      "slug": "24-hour-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "24 HOUR FITNESS",
+        "24HR FITNESS"
+      ]
+    },
+    {
+      "name": "Crunch Fitness",
+      "slug": "crunch-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CRUNCH FITNESS",
+        "CRUNCH"
+      ]
+    },
+    {
+      "name": "Orangetheory Fitness",
+      "slug": "orangetheory-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ORANGETHEORY",
+        "ORANGE THEORY",
+        "OTF"
+      ]
+    },
+    {
+      "name": "Barry's",
+      "slug": "barrys",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BARRYS",
+        "BARRY'S BOOTCAMP"
+      ]
+    },
+    {
+      "name": "SoulCycle",
+      "slug": "soulcycle",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SOULCYCLE",
+        "SOUL CYCLE"
+      ]
+    },
+    {
+      "name": "Peloton",
+      "slug": "peloton",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PELOTON",
+        "PELOTON INTERACTIVE",
+        "PELOTON MEMBERSHIP"
+      ]
+    },
+    {
+      "name": "ClassPass",
+      "slug": "classpass",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CLASSPASS",
+        "CLASS PASS"
+      ]
+    },
+    {
+      "name": "CorePower Yoga",
+      "slug": "corepower-yoga",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COREPOWER YOGA",
+        "COREPOWER"
+      ]
+    },
+    {
+      "name": "YMCA",
+      "slug": "ymca",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "YMCA",
+        "YMCA OF GREATER NEW YORK"
+      ]
+    },
+    {
+      "name": "Blink Fitness",
+      "slug": "blink-fitness",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BLINK FITNESS",
+        "BLINK"
+      ]
+    },
+    {
+      "name": "New York Sports Club",
+      "slug": "new-york-sports-club",
+      "category": "fitness",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "NEW YORK SPORTS CLUB",
+        "NYSC"
+      ]
+    },
+    {
+      "name": "Strava",
+      "slug": "strava",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STRAVA",
+        "STRAVA INC"
+      ]
+    },
+    {
+      "name": "Whoop",
+      "slug": "whoop",
+      "category": "fitness",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WHOOP",
+        "WHOOP INC"
+      ]
+    },
+    {
+      "name": "Verizon",
+      "slug": "verizon",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VERIZON",
+        "VERIZON WIRELESS",
+        "VZ WIRELESS",
+        "VZW"
+      ]
+    },
+    {
+      "name": "AT&T",
+      "slug": "atandt",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ATT",
+        "AT&T",
+        "AT&T WIRELESS",
+        "ATT BILL PAYMENT"
+      ]
+    },
+    {
+      "name": "T-Mobile",
+      "slug": "t-mobile",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "T-MOBILE",
+        "TMOBILE",
+        "T MOBILE"
+      ]
+    },
+    {
+      "name": "Mint Mobile",
+      "slug": "mint-mobile",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MINT MOBILE",
+        "MINTMOBILE"
+      ]
+    },
+    {
+      "name": "Visible",
+      "slug": "visible",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VISIBLE",
+        "VISIBLE WIRELESS"
+      ]
+    },
+    {
+      "name": "Google Fi",
+      "slug": "google-fi",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GOOGLE FI",
+        "GOOGLE FI WIRELESS"
+      ]
+    },
+    {
+      "name": "Cricket Wireless",
+      "slug": "cricket-wireless",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CRICKET WIRELESS",
+        "CRICKET"
+      ]
+    },
+    {
+      "name": "Spectrum",
+      "slug": "spectrum",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SPECTRUM",
+        "CHARTER SPECTRUM",
+        "CHARTER COMM"
+      ]
+    },
+    {
+      "name": "Xfinity",
+      "slug": "xfinity",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "XFINITY",
+        "COMCAST",
+        "COMCAST XFINITY"
+      ]
+    },
+    {
+      "name": "Optimum",
+      "slug": "optimum",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OPTIMUM",
+        "ALTICE OPTIMUM",
+        "CABLEVISION"
+      ]
+    },
+    {
+      "name": "Verizon Fios",
+      "slug": "verizon-fios",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VERIZON FIOS",
+        "FIOS"
+      ]
+    },
+    {
+      "name": "Cox Communications",
+      "slug": "cox-communications",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COX",
+        "COX COMMUNICATIONS",
+        "COX COMM"
+      ]
+    },
+    {
+      "name": "Starlink",
+      "slug": "starlink",
+      "category": "telecom",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STARLINK",
+        "SPACEX STARLINK"
+      ]
+    },
+    {
+      "name": "Con Edison",
+      "slug": "con-edison",
+      "category": "utilities",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "CON EDISON",
+        "CONED",
+        "CON ED",
+        "CONSOLIDATED EDISON"
+      ]
+    },
+    {
+      "name": "National Grid",
+      "slug": "national-grid",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NATIONAL GRID",
+        "NATIONALGRID"
+      ]
+    },
+    {
+      "name": "PG&E",
+      "slug": "pgande",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PG&E",
+        "PGE",
+        "PACIFIC GAS ELECTRIC"
+      ]
+    },
+    {
+      "name": "PSE&G",
+      "slug": "pseandg",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PSE&G",
+        "PSEG",
+        "PUBLIC SERVICE ELEC"
+      ]
+    },
+    {
+      "name": "Duke Energy",
+      "slug": "duke-energy",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DUKE ENERGY",
+        "DUKE ENERGY PAYMENT"
+      ]
+    },
+    {
+      "name": "Southern California Edison",
+      "slug": "southern-california-edison",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SOUTHERN CALIFORNIA EDISON",
+        "SCE",
+        "SO CAL EDISON"
+      ]
+    },
+    {
+      "name": "Florida Power & Light",
+      "slug": "florida-power-and-light",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FPL",
+        "FLORIDA POWER LIGHT",
+        "FLORIDA POWER & LIGHT"
+      ]
+    },
+    {
+      "name": "ComEd",
+      "slug": "comed",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "COMED",
+        "COMMONWEALTH EDISON"
+      ]
+    },
+    {
+      "name": "Georgia Power",
+      "slug": "georgia-power",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GEORGIA POWER",
+        "GA POWER"
+      ]
+    },
+    {
+      "name": "Dominion Energy",
+      "slug": "dominion-energy",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DOMINION ENERGY",
+        "DOMINION"
+      ]
+    },
+    {
+      "name": "Xcel Energy",
+      "slug": "xcel-energy",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "XCEL ENERGY",
+        "XCEL"
+      ]
+    },
+    {
+      "name": "NYC Water Board",
+      "slug": "nyc-water-board",
+      "category": "utilities",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "NYC WATER BOARD",
+        "NYC DEP WATER",
+        "NYC WATER"
+      ]
+    },
+    {
+      "name": "Waste Management",
+      "slug": "waste-management",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WASTE MANAGEMENT",
+        "WM CORPORATE"
+      ]
+    },
+    {
+      "name": "Ring",
+      "slug": "ring",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RING",
+        "RING PROTECT",
+        "RING MONTHLY"
+      ]
+    },
+    {
+      "name": "SimpliSafe",
+      "slug": "simplisafe",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SIMPLISAFE",
+        "SIMPLI SAFE"
+      ]
+    },
+    {
+      "name": "ADT",
+      "slug": "adt",
+      "category": "utilities",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ADT",
+        "ADT SECURITY"
+      ]
+    },
+    {
+      "name": "AMC Theatres",
+      "slug": "amc-theatres",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMC",
+        "AMC THEATRES",
+        "AMC ONLINE"
+      ]
+    },
+    {
+      "name": "Regal Cinemas",
+      "slug": "regal-cinemas",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "REGAL",
+        "REGAL CINEMAS"
+      ]
+    },
+    {
+      "name": "Cinemark",
+      "slug": "cinemark",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CINEMARK",
+        "CINEMARK THEATRES"
+      ]
+    },
+    {
+      "name": "Alamo Drafthouse",
+      "slug": "alamo-drafthouse",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALAMO DRAFTHOUSE",
+        "ALAMO DRAFTHOUSE CINEMA"
+      ]
+    },
+    {
+      "name": "Fandango",
+      "slug": "fandango",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FANDANGO",
+        "FANDANGO TICKETS"
+      ]
+    },
+    {
+      "name": "Dave & Buster's",
+      "slug": "dave-and-busters",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DAVE BUSTERS",
+        "DAVE & BUSTER'S",
+        "DAVE AND BUSTERS"
+      ]
+    },
+    {
+      "name": "Topgolf",
+      "slug": "topgolf",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TOPGOLF",
+        "TOP GOLF"
+      ]
+    },
+    {
+      "name": "Bowlero",
+      "slug": "bowlero",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BOWLERO",
+        "BOWLMOR"
+      ]
+    },
+    {
+      "name": "Six Flags",
+      "slug": "six-flags",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SIX FLAGS",
+        "SIX FLAGS GREAT ADVENTURE"
+      ]
+    },
+    {
+      "name": "Walt Disney World",
+      "slug": "walt-disney-world",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "WALT DISNEY WORLD",
+        "DISNEY WORLD",
+        "WDW"
+      ]
+    },
+    {
+      "name": "Universal Studios",
+      "slug": "universal-studios",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "UNIVERSAL STUDIOS",
+        "UNIVERSAL ORLANDO"
+      ]
+    },
+    {
+      "name": "Steam",
+      "slug": "steam",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STEAM",
+        "STEAMGAMES",
+        "STEAM GAMES",
+        "VALVE"
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "slug": "playstation",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PLAYSTATION",
+        "PLAYSTATION NETWORK",
+        "SONY PLAYSTATION"
+      ]
+    },
+    {
+      "name": "Xbox",
+      "slug": "xbox",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "XBOX",
+        "MICROSOFT XBOX",
+        "XBOX GAME PASS"
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "slug": "nintendo",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NINTENDO",
+        "NINTENDO ESHOP"
+      ]
+    },
+    {
+      "name": "Madison Square Garden",
+      "slug": "madison-square-garden",
+      "category": "entertainment",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "MADISON SQUARE GARDEN",
+        "MSG",
+        "MSG ENTERTAINMENT"
+      ]
+    },
+    {
+      "name": "Barclays Center",
+      "slug": "barclays-center",
+      "category": "entertainment",
+      "city": "Brooklyn",
+      "state": "NY",
+      "aliases": [
+        "BARCLAYS CENTER",
+        "BARCLAYS CTR"
+      ]
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "slug": "the-metropolitan-museum-of-art",
+      "category": "entertainment",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "METROPOLITAN MUSEUM",
+        "THE MET",
+        "MET MUSEUM"
+      ]
+    },
+    {
+      "name": "MoMA",
+      "slug": "moma",
+      "category": "entertainment",
+      "city": "New York",
+      "state": "NY",
+      "aliases": [
+        "MOMA",
+        "MUSEUM OF MODERN ART"
+      ]
+    },
+    {
+      "name": "Live Nation",
+      "slug": "live-nation",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LIVE NATION",
+        "LIVENATION"
+      ]
+    },
+    {
+      "name": "Dave",
+      "slug": "dave",
+      "category": "entertainment",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "DAVE INC",
+        "DAVE MEMBERSHIP"
+      ]
+    },
+    {
+      "name": "The Home Depot",
+      "slug": "the-home-depot",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HOME DEPOT",
+        "THE HOME DEPOT",
+        "HOMEDEPOT"
+      ]
+    },
+    {
+      "name": "Lowe's",
+      "slug": "lowes",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LOWES",
+        "LOWE'S",
+        "LOWES HOME IMPROVEMENT"
+      ]
+    },
+    {
+      "name": "Ace Hardware",
+      "slug": "ace-hardware",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ACE HARDWARE",
+        "ACE HDWE"
+      ]
+    },
+    {
+      "name": "Menards",
+      "slug": "menards",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MENARDS",
+        "MENARDS INC"
+      ]
+    },
+    {
+      "name": "Harbor Freight",
+      "slug": "harbor-freight",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HARBOR FREIGHT",
+        "HARBOR FREIGHT TOOLS"
+      ]
+    },
+    {
+      "name": "Sherwin-Williams",
+      "slug": "sherwin-williams",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SHERWIN-WILLIAMS",
+        "SHERWIN WILLIAMS"
+      ]
+    },
+    {
+      "name": "Floor & Decor",
+      "slug": "floor-and-decor",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FLOOR DECOR",
+        "FLOOR & DECOR",
+        "FLOOR AND DECOR"
+      ]
+    },
+    {
+      "name": "Tractor Supply",
+      "slug": "tractor-supply",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TRACTOR SUPPLY",
+        "TRACTOR SUPPLY CO"
+      ]
+    },
+    {
+      "name": "TaskRabbit",
+      "slug": "taskrabbit",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TASKRABBIT",
+        "TASK RABBIT"
+      ]
+    },
+    {
+      "name": "Angi",
+      "slug": "angi",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ANGI",
+        "ANGIES LIST",
+        "HOMEADVISOR"
+      ]
+    },
+    {
+      "name": "Thumbtack",
+      "slug": "thumbtack",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "THUMBTACK",
+        "THUMBTACK INC"
+      ]
+    },
+    {
+      "name": "Handy",
+      "slug": "handy",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "HANDY",
+        "HANDY TECHNOLOGIES"
+      ]
+    },
+    {
+      "name": "U-Haul",
+      "slug": "u-haul",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "U-HAUL",
+        "UHAUL",
+        "U HAUL"
+      ]
+    },
+    {
+      "name": "Public Storage",
+      "slug": "public-storage",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PUBLIC STORAGE",
+        "PUBLIC STORAGE RENT"
+      ]
+    },
+    {
+      "name": "Extra Space Storage",
+      "slug": "extra-space-storage",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EXTRA SPACE STORAGE",
+        "EXTRA SPACE"
+      ]
+    },
+    {
+      "name": "Rent the Runway",
+      "slug": "rent-the-runway",
+      "category": "home-improvement",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "RENT THE RUNWAY",
+        "RTR"
+      ]
+    },
+    {
+      "name": "Nike",
+      "slug": "nike",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NIKE",
+        "NIKE STORE",
+        "NIKE ONLINE"
+      ]
+    },
+    {
+      "name": "Adidas",
+      "slug": "adidas",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ADIDAS",
+        "ADIDAS US"
+      ]
+    },
+    {
+      "name": "Lululemon",
+      "slug": "lululemon",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LULULEMON",
+        "LULULEMON ATHLETICA"
+      ]
+    },
+    {
+      "name": "Old Navy",
+      "slug": "old-navy",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "OLD NAVY",
+        "OLD NAVY US"
+      ]
+    },
+    {
+      "name": "Gap",
+      "slug": "gap",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "GAP",
+        "GAP US",
+        "THE GAP"
+      ]
+    },
+    {
+      "name": "Banana Republic",
+      "slug": "banana-republic",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BANANA REPUBLIC",
+        "BANANA REP"
+      ]
+    },
+    {
+      "name": "J.Crew",
+      "slug": "j-crew",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "J CREW",
+        "J.CREW",
+        "JCREW"
+      ]
+    },
+    {
+      "name": "Uniqlo",
+      "slug": "uniqlo",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "UNIQLO",
+        "UNIQLO USA"
+      ]
+    },
+    {
+      "name": "H&M",
+      "slug": "handm",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "H&M",
+        "H & M",
+        "HM"
+      ]
+    },
+    {
+      "name": "Zara",
+      "slug": "zara",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ZARA",
+        "ZARA USA"
+      ]
+    },
+    {
+      "name": "Nordstrom",
+      "slug": "nordstrom",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "NORDSTROM",
+        "NORDSTROM RACK"
+      ]
+    },
+    {
+      "name": "Macy's",
+      "slug": "macys",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MACYS",
+        "MACY'S"
+      ]
+    },
+    {
+      "name": "Kohl's",
+      "slug": "kohls",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "KOHLS",
+        "KOHL'S"
+      ]
+    },
+    {
+      "name": "TJ Maxx",
+      "slug": "tj-maxx",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "TJ MAXX",
+        "TJMAXX",
+        "T J MAXX"
+      ]
+    },
+    {
+      "name": "Marshalls",
+      "slug": "marshalls",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MARSHALLS",
+        "MARSHALLS STORE"
+      ]
+    },
+    {
+      "name": "Ross Dress for Less",
+      "slug": "ross-dress-for-less",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ROSS",
+        "ROSS STORES",
+        "ROSS DRESS FOR LESS"
+      ]
+    },
+    {
+      "name": "Burlington",
+      "slug": "burlington",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BURLINGTON",
+        "BURLINGTON STORES",
+        "BURLINGTON COAT"
+      ]
+    },
+    {
+      "name": "Foot Locker",
+      "slug": "foot-locker",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "FOOT LOCKER",
+        "FOOTLOCKER"
+      ]
+    },
+    {
+      "name": "American Eagle",
+      "slug": "american-eagle",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "AMERICAN EAGLE",
+        "AE OUTFITTERS",
+        "AMERICAN EAGLE OUTFTR"
+      ]
+    },
+    {
+      "name": "Abercrombie & Fitch",
+      "slug": "abercrombie-and-fitch",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ABERCROMBIE",
+        "ABERCROMBIE & FITCH",
+        "ABERCROMBIE FITCH"
+      ]
+    },
+    {
+      "name": "Urban Outfitters",
+      "slug": "urban-outfitters",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "URBAN OUTFITTERS",
+        "URBAN OUTFITTER"
+      ]
+    },
+    {
+      "name": "Anthropologie",
+      "slug": "anthropologie",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ANTHROPOLOGIE",
+        "ANTHROPOLOGIE INC"
+      ]
+    },
+    {
+      "name": "Everlane",
+      "slug": "everlane",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "EVERLANE",
+        "EVERLANE INC"
+      ]
+    },
+    {
+      "name": "Patagonia",
+      "slug": "patagonia",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "PATAGONIA",
+        "PATAGONIA INC"
+      ]
+    },
+    {
+      "name": "The North Face",
+      "slug": "the-north-face",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "THE NORTH FACE",
+        "NORTH FACE"
+      ]
+    },
+    {
+      "name": "Levi's",
+      "slug": "levis",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "LEVIS",
+        "LEVI'S",
+        "LEVI STRAUSS"
+      ]
+    },
+    {
+      "name": "Madewell",
+      "slug": "madewell",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "MADEWELL",
+        "MADEWELL INC"
+      ]
+    },
+    {
+      "name": "Aritzia",
+      "slug": "aritzia",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ARITZIA",
+        "ARITZIA LP"
+      ]
+    },
+    {
+      "name": "Stitch Fix",
+      "slug": "stitch-fix",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "STITCH FIX",
+        "STITCHFIX"
+      ]
+    },
+    {
+      "name": "ThredUp",
+      "slug": "thredup",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "THREDUP",
+        "THRED UP"
+      ]
+    },
+    {
+      "name": "Vuori",
+      "slug": "vuori",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "VUORI",
+        "VUORI INC"
+      ]
+    },
+    {
+      "name": "Allbirds",
+      "slug": "allbirds",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "ALLBIRDS",
+        "ALLBIRDS INC"
+      ]
+    },
+    {
+      "name": "Bonobos",
+      "slug": "bonobos",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "BONOBOS",
+        "BONOBOS INC"
+      ]
+    },
+    {
+      "name": "Carhartt",
+      "slug": "carhartt",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "CARHARTT",
+        "CARHARTT INC"
+      ]
+    },
+    {
+      "name": "Skims",
+      "slug": "skims",
+      "category": "clothing",
+      "city": "",
+      "state": "",
+      "aliases": [
+        "SKIMS",
+        "SKIMS BODY"
+      ]
+    }
+  ]
+}
