@@ -20,7 +20,8 @@ def evaluate(cases: list[dict]) -> dict:
     for case in cases:
         expected = case["expected"]
         normalized = normalize(case["descriptor"])
-        result = match(normalized.text)
+        alternates = (f"{normalized.text} {normalized.city}",) if normalized.city else ()
+        result = match(normalized.text, alternates=alternates)
         got = result.merchant.slug if result.merchant else None
         if expected is not None:
             has_expected += 1

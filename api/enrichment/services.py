@@ -16,7 +16,8 @@ from .normalizer import Normalized, normalize
 def _run(raw: str) -> tuple[Normalized, MatchResult, int]:
     start = time.perf_counter()
     normalized = normalize(raw)
-    result = match(normalized.text)
+    alternates = (f"{normalized.text} {normalized.city}",) if normalized.city else ()
+    result = match(normalized.text, alternates=alternates)
     latency_ms = int((time.perf_counter() - start) * 1000)
     return normalized, result, latency_ms
 

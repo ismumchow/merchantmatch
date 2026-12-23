@@ -26,3 +26,12 @@ def test_enrich_empty_normalized_text_is_logged_unmatched(catalog):
     req = enrich("#1234 4155551234 CA")
     assert req.method == "unmatched" and req.normalized_descriptor == ""
     assert req.extracted_state == "CA"
+
+
+@pytest.mark.django_db
+def test_name_ending_in_a_city_word_still_matches(catalog):
+    # "MOBILE" is a city, so the normalizer strips it; the exact tier must still try the
+    # un-stripped phrase before falling back to fuzzy matching on "MINT".
+    req = enrich("MINT MOBILE 800-683-7392 CA")
+    assert req.merchant == catalog["mint-mobile"]
+    assert req.method == "exact"

@@ -70,7 +70,18 @@ def _trigram(text: str) -> MatchResult | None:
     )
 
 
-def match(text: str) -> MatchResult:
+def match(text: str, *, alternates: tuple[str, ...] = ()) -> MatchResult:
+    """Resolve normalized text to a merchant.
+
+    `alternates` are other exact-tier spellings worth one indexed lookup each before the
+    fuzzy tier runs: the caller passes the text with its extracted city re-attached, because
+    some merchants end in a word that is also a city ("MINT MOBILE", "ORANGE THEORY").
+    """
     if not text:
         return UNMATCHED
-    return _exact(text) or _trigram(text) or UNMATCHED
+    if hit := _exact(text):
+        return hit
+    for alt in alternates:
+        if alt and alt != text and (hit := _exact(alt)):
+            return hit
+    return _trigram(text) or UNMATCHED

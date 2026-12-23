@@ -35,6 +35,8 @@ def catalog(db):
         # Chipotle deliberately precedes DoorDash so an id tie-break would pick Chipotle.
         ("Chipotle Mexican Grill", "chipotle-mexican-grill", "groceries", ["CHIPOTLE"]),
         ("DoorDash", "doordash", "groceries", ["DOORDASH"]),
+        # name ends in a word that is also a US city (Mobile, AL)
+        ("Mint Mobile", "mint-mobile", "streaming", ["MINT MOBILE"]),
     ]
     out = {}
     for name, slug, cat, aliases in spec:
