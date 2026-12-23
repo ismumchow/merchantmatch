@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+api/staticfiles/
+api/dashboard_dist/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# CDK
+cdk.out/
+
+# Env
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
