@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ApiError } from "../api/client";
 import { useConfirm, useUnmatched } from "../api/hooks";
 import type { Merchant, UnmatchedRow } from "../api/types";
 import MerchantPicker from "../components/MerchantPicker";
@@ -10,10 +11,18 @@ export default function Unmatched() {
   const [open, setOpen] = useState<string | null>(null);
   const [flash, setFlash] = useState<string | null>(null);
 
-  const pick = async (row: UnmatchedRow, m: Merchant) => {
-    const result = await confirm.mutateAsync({ requestId: row.latest_request_id, merchantId: m.id });
-    setOpen(null);
-    setFlash(`Mapped "${result.alias}" to ${m.name}: ${int(result.updated)} request${result.updated === 1 ? "" : "s"} updated.`);
+  const pick = (row: UnmatchedRow, m: Merchant) => {
+    setFlash(null);
+    confirm.mutate(
+      { requestId: row.latest_request_id, merchantId: m.id },
+      {
+        onSuccess: (result) => {
+          setOpen(null);
+          setFlash(`Mapped "${result.alias}" to ${m.name}: ${int(result.updated)} request${result.updated === 1 ? "" : "s"} updated.`);
+        },
+        // on error: confirm.isError shows the banner and the picker stays open to retry
+      },
+    );
   };
 
   return (
@@ -29,7 +38,12 @@ export default function Unmatched() {
           {flash}
         </div>
       )}
-      {confirm.isError && <div className="error" style={{ marginBottom: 12 }}>Could not save that mapping.</div>}
+      {confirm.isError && (
+        <div className="error" style={{ marginBottom: 12 }}>
+          Could not save that mapping
+          {confirm.error instanceof ApiError ? ` (${confirm.error.status})` : ""}. Pick again or cancel.
+        </div>
+      )}
 
       <div className="card" style={{ padding: 0 }}>
         <table className="tbl">
@@ -52,7 +66,7 @@ export default function Unmatched() {
                     <MerchantPicker
                       busy={confirm.isPending}
                       onCancel={() => setOpen(null)}
-                      onPick={(m) => void pick(row, m)}
+                      onPick={(m) => pick(row, m)}
                     />
                   ) : (
                     <button className="btn btn-sm" onClick={() => setOpen(row.normalized_descriptor)}>

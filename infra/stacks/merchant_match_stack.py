@@ -12,6 +12,7 @@ from aws_cdk import aws_ecs as ecs
 from aws_cdk import aws_ecs_patterns as ecs_patterns
 from aws_cdk import aws_logs as logs
 from aws_cdk import aws_rds as rds
+from aws_cdk import aws_secretsmanager as secretsmanager
 from constructs import Construct
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -65,13 +66,24 @@ class MerchantMatchStack(Stack):
         log_group = logs.LogGroup(
             self, "ApiLogs", retention=logs.RetentionDays.ONE_MONTH, removal_policy=RemovalPolicy.DESTROY
         )
+        django_secret = secretsmanager.Secret(
+            self,
+            "DjangoSecretKey",
+            description="Django SECRET_KEY for Merchant Match",
+            generate_secret_string=secretsmanager.SecretStringGenerator(
+                password_length=64, exclude_punctuation=True
+            ),
+        )
+        # ALLOWED_HOSTS stays "*": the ALB health-checks tasks by private IP (Host header is
+        # the IP), and Django cannot wildcard IP ranges. The service security group only
+        # admits the load balancer, so the host header is not a trust boundary here.
         environment = {"DEBUG": "false", "ALLOWED_HOSTS": "*", "DB_NAME": DB_NAME}
         secrets = {
             "DB_HOST": ecs.Secret.from_secrets_manager(db.secret, "host"),
             "DB_PORT": ecs.Secret.from_secrets_manager(db.secret, "port"),
             "DB_USER": ecs.Secret.from_secrets_manager(db.secret, "username"),
             "DB_PASSWORD": ecs.Secret.from_secrets_manager(db.secret, "password"),
-            "SECRET_KEY": ecs.Secret.from_secrets_manager(db.secret, "password"),
+            "SECRET_KEY": ecs.Secret.from_secrets_manager(django_secret),
         }
 
         service = ecs_patterns.ApplicationLoadBalancedFargateService(

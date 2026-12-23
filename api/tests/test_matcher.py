@@ -55,3 +55,16 @@ def test_leading_alias_beats_equal_or_higher_similarity(catalog):
 def test_short_alias_is_not_a_prefix_match(catalog):
     MerchantAlias.objects.create(merchant=catalog["uber"], alias="UBR")
     assert match("UBR MOUNTAIN SUPPLY WAREHOUSE").method == "unmatched"
+
+
+@pytest.mark.django_db
+def test_leading_alias_confidence_is_floored_at_accept_threshold(catalog, settings):
+    from merchants.models import Category, Merchant
+
+    verizon = Merchant.objects.create(
+        name="Verizon", slug="verizon", category=Category.objects.get(slug="streaming")
+    )
+    MerchantAlias.objects.create(merchant=verizon, alias="VERIZON")
+    r = match("VERIZON WRLS MY ACCT VE")  # raw similarity to "VERIZON" is about 0.36
+    assert r.merchant == verizon and r.method == "trigram"
+    assert r.confidence == settings.MATCH_ACCEPT_THRESHOLD

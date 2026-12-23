@@ -58,14 +58,18 @@ def _trigram(text: str) -> MatchResult | None:
     leading = [c for c in candidates if _leads(text, c.alias)]
     if leading:
         best = max(leading, key=lambda c: len(c.alias))
+        # A leading alias is accepted on position, not score; report at least the accept
+        # threshold so consumers filtering on confidence keep it.
+        confidence = max(float(best.score), settings.MATCH_ACCEPT_THRESHOLD)
     else:
         best = candidates[0]
         if best.score < settings.MATCH_ACCEPT_THRESHOLD:
             return None
+        confidence = float(best.score)
     return MatchResult(
         merchant=best.merchant,
         method=Method.TRIGRAM,
-        confidence=round(float(best.score), 3),
+        confidence=round(confidence, 3),
         matched_alias=best.alias,
     )
 

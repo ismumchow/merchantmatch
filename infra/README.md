@@ -14,6 +14,8 @@ internet ──> ALB (public subnets) ──> Fargate service: Django + gunicorn
   credentials. Only the API service's and the migrate task's security groups can reach port 5432.
 - **ECS Fargate**: one 0.5 vCPU / 1 GB task built from `api/Dockerfile` (which also bundles the
   dashboard), health-checked on `/api/v1/health/`, circuit-breaker rollback on failed deploys.
+  Django's `SECRET_KEY` is its own generated secret. `ALLOWED_HOSTS` is `*` because the ALB
+  health-checks tasks by private IP; the service security group only admits the ALB.
 - **Migrate task definition**: same image, `python manage.py migrate`, for one-off runs.
 
 ## Verified, not deployed

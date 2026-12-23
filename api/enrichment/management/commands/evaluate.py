@@ -3,8 +3,7 @@ from pathlib import Path
 
 from django.core.management.base import BaseCommand
 
-from enrichment.matcher import match
-from enrichment.normalizer import normalize
+from enrichment.services import resolve
 
 CORPUS = Path(__file__).resolve().parents[2] / "fixtures" / "eval_descriptors.json"
 
@@ -19,9 +18,7 @@ def evaluate(cases: list[dict]) -> dict:
     failures = []
     for case in cases:
         expected = case["expected"]
-        normalized = normalize(case["descriptor"])
-        alternates = (f"{normalized.text} {normalized.city}",) if normalized.city else ()
-        result = match(normalized.text, alternates=alternates)
+        normalized, result = resolve(case["descriptor"])
         got = result.merchant.slug if result.merchant else None
         if expected is not None:
             has_expected += 1

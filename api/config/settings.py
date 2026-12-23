@@ -47,6 +47,10 @@ DATABASES = {
         default="postgres://merchantmatch:merchantmatch@localhost:5432/merchantmatch",
     )
 }
+# Reuse connections across requests: each new connection also pays the pg_trgm
+# set_config round trip in enrichment/apps.py.
+DATABASES["default"]["CONN_MAX_AGE"] = env.int("CONN_MAX_AGE", default=60)
+DATABASES["default"]["CONN_HEALTH_CHECKS"] = True
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 LANGUAGE_CODE = "en-us"

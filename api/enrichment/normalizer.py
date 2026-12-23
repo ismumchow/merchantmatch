@@ -20,9 +20,34 @@ class Normalized:
     tokens_removed: tuple[str, ...]
 
 
+# Latin letters with no Unicode decomposition, spelled the way statements spell them.
+_LATIN_FALLBACK = str.maketrans(
+    {
+        "Ø": "O",
+        "ø": "o",
+        "Æ": "AE",
+        "æ": "ae",
+        "Œ": "OE",
+        "œ": "oe",
+        "ß": "SS",
+        "Ð": "D",
+        "ð": "d",
+        "Þ": "TH",
+        "þ": "th",
+        "Ł": "L",
+        "ł": "l",
+        "Đ": "D",
+        "đ": "d",
+    }
+)
+_ZIP = re.compile(r"^\d{5}(?:-\d{4})?$")
+
+
 def _fold(raw: str) -> str:
-    decomposed = unicodedata.normalize("NFKD", raw)
-    ascii_only = "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+    decomposed = unicodedata.normalize("NFKD", raw.translate(_LATIN_FALLBACK))
+    stripped = "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+    # Anything still outside ASCII (CJK, symbols) carries no matchable signal.
+    ascii_only = stripped.encode("ascii", "ignore").decode()
     return _WS.sub(" ", ascii_only.upper()).strip()
 
 
@@ -72,8 +97,11 @@ def _strip_pattern(pattern: re.Pattern[str], text: str, removed: list[str]) -> s
 
 def _extract_location(text: str, removed: list[str]) -> tuple[str, str | None, str | None]:
     tokens = text.split()
+    # "BROOKLYN NY 11201": a zip after the state is part of the location, not an ID.
+    if len(tokens) >= 2 and _ZIP.match(tokens[-1]) and tokens[-2] in rules.US_STATES:
+        removed.append(tokens.pop())
     if not tokens or tokens[-1] not in rules.US_STATES:
-        return text, None, None
+        return " ".join(tokens), None, None
     state = tokens[-1]
     body = tokens[:-1]
     cities = rules.load_cities()

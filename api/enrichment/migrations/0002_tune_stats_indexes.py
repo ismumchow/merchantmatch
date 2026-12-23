@@ -7,7 +7,7 @@ class Migration(migrations.Migration):
     dependencies = [
         ("core", "0001_initial"),
         ("enrichment", "0001_initial"),
-        ("merchants", "0003_alias_gin_index"),
+        ("merchants", "0001_initial"),
     ]
 
     operations = [

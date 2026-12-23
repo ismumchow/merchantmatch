@@ -37,7 +37,7 @@ raw descriptor
    │   • processor prefixes dropped        SQ *, TST*, PAYPAL *, …
    │   • platform prefixes canonicalised   AMZN Mktp US* → AMAZON, UBER * → UBER …
    │   • URLs, phone numbers, store numbers, reference codes removed
-   │   • trailing CITY ST extracted (city only if it is a known US city)
+   │   • trailing CITY ST [ZIP] extracted (city only if it is a known US city)
    ▼
 "BLUE BOTTLE COF"  + city/state
    │
@@ -46,6 +46,7 @@ raw descriptor
    ├─ tier 2  trigram           alias % text on a GIN gin_trgm_ops index,
    │          ranked by similarity; the alias that is the *leading phrase*
    │          of the text wins ("DOORDASH CHIPOTLE" is a DoorDash charge)  → confidence = similarity
+   │          (a leading-phrase hit reports at least 0.45, the accept threshold)
    └─ tier 3  unmatched                                                     → confidence 0
    │
    ▼
@@ -67,8 +68,8 @@ how many were right"; recall is "of the merchants we should have found, how many
 
 | catalog loaded | precision | recall |
 |---|---:|---:|
-| curated only (422 merchants, 997 aliases), what CI asserts (floor 0.90 / 0.80) | 1.000 | 0.997 |
-| curated + 50K synthetic long-tail merchants (159,595 aliases) | 0.985 | 0.997 |
+| curated only (422 merchants, 996 aliases), what CI asserts (floor 0.90 / 0.80) | 1.000 | 0.997 |
+| curated + 50K synthetic long-tail merchants (159,595 aliases), measured at `dc25b68` | 0.985 | 0.997 |
 
 The gap between the two rows is the honest cost of a big catalog: six of the 32 "should be
 nothing" lines (`SUNRISE DINER`, `VILLAGE VET CLINIC`, …) fuzzy-match a synthetic
@@ -109,7 +110,7 @@ Requires Docker, Python 3.11+ and Node 20+.
 make up                 # Postgres 16 in Docker (localhost:5432)
 make install            # Python venv + deps into api/.venv
 make migrate            # schema, pg_trgm extension, indexes
-make seed               # curated catalog: 422 merchants, ~1,000 aliases
+make seed               # curated catalog: 422 merchants, 996 aliases
 cd api && .venv/bin/python manage.py create_api_key --name dev   # prints the key once
 make run                # API on http://localhost:8000
 make dashboard          # dashboard on http://localhost:5173 (proxies /api to :8000)

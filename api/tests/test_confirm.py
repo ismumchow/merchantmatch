@@ -18,8 +18,9 @@ def test_confirm_learns_alias_and_backfills(auth_client, catalog):
     assert EnrichmentRequest.objects.filter(method="confirmed", confidence=1).count() == 3
     assert MerchantAlias.objects.get(alias="BLU BTTL").source == "learned"
     assert enrich("BLU BTTL").method == "exact"
-    # idempotent: nothing left to update
-    assert auth_client.post(url, {"merchant_id": m.id}, format="json").json()["updated"] == 0
+    # idempotent: nothing left to update, still a 200
+    again = auth_client.post(url, {"merchant_id": m.id}, format="json")
+    assert again.status_code == 200 and again.json()["updated"] == 0
 
 
 @pytest.mark.django_db
@@ -39,7 +40,11 @@ def test_confirm_reassigns_wrong_alias(auth_client, catalog):
 def test_confirm_404s_and_400s(auth_client, catalog):
     req = enrich("nope nope")
     url = f"/api/v1/enrich/{req.id}/confirm/"
+    aliases_before = MerchantAlias.objects.count()
     assert auth_client.post(url, {"merchant_id": 999999}, format="json").status_code == 404
+    req.refresh_from_db()
+    assert req.method == "unmatched" and req.merchant is None
+    assert MerchantAlias.objects.count() == aliases_before
     assert auth_client.post(url, {}, format="json").status_code == 400
     assert (
         auth_client.post(

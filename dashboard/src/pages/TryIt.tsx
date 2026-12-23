@@ -58,14 +58,17 @@ export function ResultCard({ result }: { result: EnrichmentRequest }) {
   );
 }
 
+const MAX_LINES = 100;
+
 export default function TryIt() {
   const [text, setText] = useState(EXAMPLES);
   const enrich = useEnrich();
+  const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  const tooMany = lines.length > MAX_LINES;
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
-    const lines = text.split("\n").map((l) => l.trim()).filter(Boolean).slice(0, 100);
-    if (lines.length) enrich.mutate(lines);
+    if (lines.length && !tooMany) enrich.mutate(lines);
   };
 
   const errorText =
@@ -78,14 +81,20 @@ export default function TryIt() {
   return (
     <>
       <h1 className="page-title">Try it</h1>
-      <p className="page-sub">One descriptor per line (up to 100). Each call is logged like real traffic.</p>
+      <p className="page-sub">One descriptor per line (up to {MAX_LINES}). Each call is logged like real traffic.</p>
       <form className="stack" onSubmit={submit}>
         <textarea className="input" value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
         <div className="row">
-          <button className="btn btn-primary" type="submit" disabled={enrich.isPending}>
+          <button className="btn btn-primary" type="submit" disabled={enrich.isPending || tooMany || lines.length === 0}>
             {enrich.isPending ? "Enriching…" : "Enrich"}
           </button>
-          <span className="muted">Struck-through chips are the tokens the normalizer removed.</span>
+          {tooMany ? (
+            <span className="error">
+              {lines.length} lines; the batch endpoint takes at most {MAX_LINES}. Remove some to continue.
+            </span>
+          ) : (
+            <span className="muted">Struck-through chips are the tokens the normalizer removed.</span>
+          )}
         </div>
       </form>
       {errorText && <div className="error" style={{ marginTop: 12 }}>{errorText}</div>}

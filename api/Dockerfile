@@ -24,6 +24,10 @@ COPY api/ ./
 RUN pip install --no-deps .
 COPY --from=dashboard /dashboard/dist ./dashboard_dist
 
+# Run as an unprivileged user; the image needs no write access to /app at runtime.
+RUN useradd --system --no-create-home --uid 10001 app && chown -R app:app /app
+USER app
+
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=3s CMD python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/')" || exit 1
 CMD ["gunicorn", "config.wsgi:application", "--bind", "0.0.0.0:8000", "--workers", "2", "--access-logfile", "-"]

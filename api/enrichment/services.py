@@ -13,11 +13,22 @@ from .models import EnrichmentRequest
 from .normalizer import Normalized, normalize
 
 
+def resolve(raw: str) -> tuple[Normalized, MatchResult]:
+    """The whole read-only pipeline: normalize, then match. Nothing is written.
+
+    This is the one place that decides what the matcher is asked, so production
+    (`prepare`) and the eval harness (`evaluate`) measure the same thing.
+    """
+    normalized = normalize(raw)
+    # Some merchants end in a word that is also a city ("MINT MOBILE"); give the exact
+    # tier one shot at the phrase with the city re-attached.
+    alternates = (f"{normalized.text} {normalized.city}",) if normalized.city else ()
+    return normalized, match(normalized.text, alternates=alternates)
+
+
 def _run(raw: str) -> tuple[Normalized, MatchResult, int]:
     start = time.perf_counter()
-    normalized = normalize(raw)
-    alternates = (f"{normalized.text} {normalized.city}",) if normalized.city else ()
-    result = match(normalized.text, alternates=alternates)
+    normalized, result = resolve(raw)
     latency_ms = int((time.perf_counter() - start) * 1000)
     return normalized, result, latency_ms
 

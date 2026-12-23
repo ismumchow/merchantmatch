@@ -10,3 +10,9 @@ def test_build_database_url_quotes_password():
 
 def test_build_database_url_defaults_port():
     assert build(host="h", port=None, name="d", user="u", password="p") == "postgres://u:p@h:5432/d"
+
+
+def test_connections_are_reused_between_requests():
+    from django.conf import settings
+
+    assert settings.DATABASES["default"]["CONN_MAX_AGE"] == 60

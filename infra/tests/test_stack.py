@@ -62,3 +62,17 @@ def test_database_is_isolated_and_reachable_only_from_the_service():
             ]
         },
     )
+
+
+def test_django_secret_key_is_its_own_secret_not_the_db_password():
+    t = synth()
+    # one generated secret for the database credentials, one for Django's SECRET_KEY
+    t.resource_count_is("AWS::SecretsManager::Secret", 2)
+    t.has_resource_properties(
+        "AWS::SecretsManager::Secret",
+        {"GenerateSecretString": {"PasswordLength": 64, "ExcludePunctuation": True}},
+    )
+    defs = t.find_resources("AWS::ECS::TaskDefinition")
+    for d in defs.values():
+        secrets = {s["Name"]: s["ValueFrom"] for s in d["Properties"]["ContainerDefinitions"][0]["Secrets"]}
+        assert secrets["SECRET_KEY"] != secrets["DB_PASSWORD"]

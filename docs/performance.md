@@ -294,9 +294,26 @@ round. Tried in a transaction, then shipped as `enrichment/0002_tune_stats_index
 
 The remaining 117 ms is the sort for `GROUP BY date_trunc('day', created_at)` over 250K
 rows, spilling to disk (`external merge  Disk: 5016kB`). The overview query stays at ~38 ms
-regardless, because it needs `latency_ms` from the heap for the percentile. Both are fine
-for a dashboard that refreshes every few seconds; if they were not, the next step is a
-daily rollup table, not another index.
+regardless, because it needs `latency_ms` from the heap for the percentile.
+
+**What the dashboard actually runs.** The Overview tiles are "all time", so the dashboard
+calls `/stats/overview/` with no `since`. That is a full scan plus a sort, and after the
+p95 fix it is one `GROUPING SETS ((method), ())` statement:
+
+```
+ GroupAggregate  (actual time=312.510..346.348 rows=4 loops=1)
+   Group Key: method
+   Group Key: ()
+   Buffers: shared hit=11 read=9423, temp read=2748 written=2759
+   ->  Sort  (actual time=191.410..237.381 rows=500012 loops=1)
+         Sort Method: external merge  Disk: 10976kB
+         ->  Seq Scan on enrichment_enrichmentrequest  (actual time=0.019..118.466 rows=500012 loops=1)
+ Execution Time: 347.830 ms
+```
+
+348 ms per load on 500K rows, cached client-side for 15 s. Acceptable for one dashboard;
+it grows linearly with the log, so the first thing to change under real traffic is a daily
+rollup table (see below), not another index.
 
 ---
 

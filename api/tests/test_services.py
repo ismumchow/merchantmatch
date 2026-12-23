@@ -1,7 +1,7 @@
 import pytest
 
 from enrichment.models import EnrichmentRequest
-from enrichment.services import enrich, enrich_batch
+from enrichment.services import enrich, enrich_batch, resolve
 
 
 @pytest.mark.django_db
@@ -35,3 +35,11 @@ def test_name_ending_in_a_city_word_still_matches(catalog):
     req = enrich("MINT MOBILE 800-683-7392 CA")
     assert req.merchant == catalog["mint-mobile"]
     assert req.method == "exact"
+
+
+@pytest.mark.django_db
+def test_resolve_is_the_single_pipeline_entry_point(catalog):
+    normalized, result = resolve("MINT MOBILE 800-683-7392 CA")
+    assert (normalized.text, normalized.city, normalized.state) == ("MINT", "MOBILE", "CA")
+    assert result.merchant == catalog["mint-mobile"] and result.method == "exact"
+    assert EnrichmentRequest.objects.count() == 0  # resolve never writes
