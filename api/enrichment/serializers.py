@@ -63,3 +63,15 @@ class EnrichmentRequestSerializer(serializers.ModelSerializer):
 
     def get_matched_alias(self, obj):
         return getattr(obj, "matched_alias", None)
+
+
+class OverviewQuerySerializer(serializers.Serializer):
+    since = serializers.DateTimeField(required=False)
+
+
+class DailyQuerySerializer(serializers.Serializer):
+    days = serializers.IntegerField(required=False, min_value=1, max_value=365, default=30)
+
+
+class UnmatchedQuerySerializer(serializers.Serializer):
+    limit = serializers.IntegerField(required=False, min_value=1, max_value=500, default=50)

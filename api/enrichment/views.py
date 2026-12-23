@@ -6,12 +6,15 @@ from rest_framework.views import APIView
 
 from core.pagination import RequestPagination
 
-from . import services
+from . import services, stats
 from .models import EnrichmentRequest
 from .serializers import (
     BatchEnrichInputSerializer,
+    DailyQuerySerializer,
     EnrichInputSerializer,
     EnrichmentRequestSerializer,
+    OverviewQuerySerializer,
+    UnmatchedQuerySerializer,
 )
 
 
@@ -51,3 +54,24 @@ class RequestListView(ListAPIView):
                 )
             qs = qs.filter(method=method)
         return qs
+
+
+class OverviewStatsView(APIView):
+    def get(self, request):
+        q = OverviewQuerySerializer(data=request.query_params)
+        q.is_valid(raise_exception=True)
+        return Response(stats.overview(q.validated_data.get("since")))
+
+
+class DailyStatsView(APIView):
+    def get(self, request):
+        q = DailyQuerySerializer(data=request.query_params)
+        q.is_valid(raise_exception=True)
+        return Response(stats.daily(q.validated_data["days"]))
+
+
+class UnmatchedStatsView(APIView):
+    def get(self, request):
+        q = UnmatchedQuerySerializer(data=request.query_params)
+        q.is_valid(raise_exception=True)
+        return Response(stats.top_unmatched(q.validated_data["limit"]))
