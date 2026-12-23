@@ -53,3 +53,16 @@ def test_confirm_404s_and_400s(auth_client, catalog):
     )
     assert resp.status_code == 400
     assert EnrichmentRequest.objects.filter(method="confirmed").count() == 0
+
+
+@pytest.mark.django_db
+def test_confirm_long_descriptor_learns_full_alias(auth_client, catalog):
+    raw = "X" * 252
+    req = enrich(raw)
+    assert req.method == "unmatched"
+    resp = auth_client.post(
+        f"/api/v1/enrich/{req.id}/confirm/", {"merchant_id": catalog["uber"].id}, format="json"
+    )
+    assert resp.status_code == 200, resp.content
+    assert MerchantAlias.objects.filter(alias=raw, merchant=catalog["uber"]).exists()
+    assert enrich(raw).method == "exact"

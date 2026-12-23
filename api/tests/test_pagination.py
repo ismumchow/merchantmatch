@@ -25,11 +25,34 @@ def test_walks_all_rows_without_gaps_or_dupes(auth_client, catalog):
     assert len(set(seen)) == len(seen)
 
 
+def _cursor(payload: str) -> str:
+    return base64.urlsafe_b64encode(payload.encode()).decode()
+
+
 @pytest.mark.django_db
-def test_bad_cursor_is_400(auth_client, catalog):
-    assert auth_client.get("/api/v1/merchants/?cursor=not-base64!!").status_code == 400
-    wrong_shape = base64.urlsafe_b64encode(b'"x"').decode()
-    assert auth_client.get(f"/api/v1/merchants/?cursor={wrong_shape}").status_code == 400
+@pytest.mark.parametrize(
+    "path,token",
+    [
+        ("/api/v1/merchants/", "not-base64!!"),
+        ("/api/v1/merchants/", _cursor('"x"')),  # not a list
+        ("/api/v1/merchants/", _cursor('["a"]')),  # wrong length
+        ("/api/v1/merchants/", _cursor('["a", "b"]')),  # id is not an integer
+        ("/api/v1/merchants/", _cursor('[1, {"x": 1}]')),  # nested object
+        ("/api/v1/merchants/", _cursor('["a\\u0000b", 1]')),  # NUL byte
+        ("/api/v1/requests/", _cursor('["2024-01-01T00:00:00+00:00", "abc"]')),
+        ("/api/v1/requests/", _cursor('["not a date", 1]')),
+    ],
+)
+def test_bad_cursor_is_400_never_500(auth_client, catalog, path, token):
+    resp = auth_client.get(f"{path}?cursor={token}")
+    assert resp.status_code == 400, resp.content
+    assert "cursor" in resp.json()
+
+
+@pytest.mark.django_db
+def test_search_with_nul_byte_is_not_a_500(auth_client, catalog):
+    resp = auth_client.get("/api/v1/merchants/?q=blue%00bottle")
+    assert resp.status_code in (200, 400)
 
 
 @pytest.mark.django_db

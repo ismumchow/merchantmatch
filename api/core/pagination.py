@@ -11,6 +11,7 @@ import binascii
 import json
 from datetime import datetime
 
+from django.core.exceptions import ValidationError as DjangoValidationError
 from django.db import connection
 from django.db.models import DateTimeField
 from rest_framework.exceptions import ValidationError
@@ -69,12 +70,15 @@ class KeysetPagination(BasePagination):
         out = []
         for name, value in zip(self._fields, values, strict=True):
             field = model._meta.get_field(name)
+            if isinstance(value, str) and "\x00" in value:
+                # Postgres rejects NUL in text parameters with a DataError (500).
+                raise ValidationError({"cursor": "invalid cursor"})
             try:
                 if isinstance(field, DateTimeField):
                     value = datetime.fromisoformat(value)
                 else:
                     value = field.to_python(value)
-            except (TypeError, ValueError) as exc:
+            except (TypeError, ValueError, DjangoValidationError) as exc:
                 raise ValidationError({"cursor": "invalid cursor"}) from exc
             out.append(value)
         return out

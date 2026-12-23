@@ -20,6 +20,8 @@ def _rate(matched: int, total: int) -> float:
 
 def overview(since: datetime | None = None) -> dict:
     where, params = ("WHERE created_at >= %s", [since]) if since else ("", [])
+    # GROUPING SETS gives the per-method counts and the whole-population latency
+    # percentiles in one scan: the `()` set is the grand total (method IS NULL).
     with connection.cursor() as cur:
         cur.execute(
             f"""
@@ -27,30 +29,26 @@ def overview(since: datetime | None = None) -> dict:
                    percentile_cont(0.95) WITHIN GROUP (ORDER BY latency_ms)
             FROM enrichment_enrichmentrequest
             {where}
-            GROUP BY method
+            GROUP BY GROUPING SETS ((method), ())
             """,
             params,
         )
         rows = cur.fetchall()
     by_method = {m: 0 for m in METHODS}
-    total = weighted_latency = 0.0
-    p95_candidates = []
-    for method, count, avg_latency, p95 in rows:
-        by_method[method] = count
-        total += count
-        weighted_latency += float(avg_latency or 0) * count
-        p95_candidates.append(float(p95 or 0))
-    total = int(total)
+    total, avg_latency, p95 = 0, 0.0, 0.0
+    for method, count, avg_ms, p95_ms in rows:
+        if method is None:
+            total, avg_latency, p95 = count, float(avg_ms or 0), float(p95_ms or 0)
+        else:
+            by_method[method] = count
     matched = by_method["exact"] + by_method["trigram"] + by_method["confirmed"]
     return {
         "total": total,
         "matched": matched,
         "match_rate": _rate(matched, total),
         "by_method": by_method,
-        "avg_latency_ms": round(weighted_latency / total, 2) if total else 0.0,
-        # Upper bound across method groups; exact per-population p95 would need a second
-        # scan and the dashboard only needs the order of magnitude.
-        "p95_latency_ms": round(max(p95_candidates), 2) if p95_candidates else 0.0,
+        "avg_latency_ms": round(avg_latency, 2),
+        "p95_latency_ms": round(p95, 2),
     }
 
 

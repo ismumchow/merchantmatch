@@ -46,7 +46,7 @@ class MerchantAlias(models.Model):
         LEARNED = "learned", "Learned"
 
     merchant = models.ForeignKey(Merchant, on_delete=models.CASCADE, related_name="aliases")
-    alias = models.CharField(max_length=200, unique=True)
+    alias = models.CharField(max_length=255, unique=True)
     source = models.CharField(max_length=16, choices=Source.choices, default=Source.SEED)
     created_at = models.DateTimeField(auto_now_add=True)
 

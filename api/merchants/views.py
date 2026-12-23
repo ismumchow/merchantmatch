@@ -12,7 +12,9 @@ SEARCH_LIMIT = 20
 
 def search_merchants(q: str, limit: int = SEARCH_LIMIT) -> list[Merchant]:
     """Top merchants by best-alias trigram similarity. Uses the GIN index via `%`."""
-    q = q.strip().upper()
+    q = q.replace("\x00", "").strip().upper()
+    if not q:
+        return []
     hits = (
         MerchantAlias.objects.filter(alias__trigram_similar=q)
         .annotate(score=TrigramSimilarity("alias", q))
